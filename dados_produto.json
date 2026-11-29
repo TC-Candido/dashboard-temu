@@ -1,5 +1,5 @@
 {
-  "geradoEm": "26/11/2026 17:34",
+  "geradoEm": "29/11/2026 11:34",
   "total": 79,
   "ativos": 46,
   "itens": [
@@ -690,7 +690,7 @@
       "embarque": "TEMU137",
       "pedido": "99-00585",
       "fornecedor": "Honesty",
-      "invoice": "SH-ZXH-260917 / SH-ZXH-260714 / 4 Units Auto Sow / SH-ZXH-260814 / SH-ZXH-260811 / GRAMPO / COMEDOURO / FRD2026092301",
+      "invoice": "TEMU148 / SH-ZXH-260917 / TEMU137 / SH-ZXH-260714 / 4 Units Auto Sow / TEMU142 / SH-ZXH-260814 / TEMU144 / SH-ZXH-260811 / TEMU151 / GRAMPO / TEMU151 / COMEDOURO / TEMU148 / FRD2026092301",
       "qtdCntr": 1,
       "tipoCntr": "40hc",
       "etd": "10/11/2026",
@@ -895,12 +895,12 @@
       "pedido": "AMOSTRA / show room",
       "fornecedor": "Temu / Honesty",
       "invoice": "26TM0928 / 26TM0926 / 26TM0934 / TEMU171 / SH-ZXH-261029 / ReferenceNumberP00056",
-      "qtdCntr": 0,
+      "qtdCntr": 1,
       "tipoCntr": "40HC",
-      "etd": "04/12/2026",
-      "eta": "21/01/2027",
-      "entrega": "02/02/2027",
-      "etaIso": "2027-01-21",
+      "etd": "28/12/2026",
+      "eta": "14/02/2027",
+      "entrega": "26/02/2027",
+      "etaIso": "2027-02-14",
       "status": "EM PRODUÇÃO",
       "ativo": true
     },
