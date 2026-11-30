@@ -1,5 +1,5 @@
 {
-  "geradoEm": "30/11/2026 08:34",
+  "geradoEm": "30/11/2026 09:00",
   "hoje": "30/11/2026",
   "limChegada": "15/12/2026",
   "limProntidao": "15/12/2026",
@@ -10,18 +10,13 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.5582,
-    "data": "27/11/2026",
-    "variacao": -0.0931,
-    "variacaoPct": -1.65,
+    "atual": 5.5617,
+    "data": "30/11/2026",
+    "variacao": 0.0048,
+    "variacaoPct": 0.09,
     "min": 4.9648,
     "max": 5.9488,
     "serie": [
-      {
-        "d": "20/10",
-        "iso": "2026-10-20",
-        "v": 5.0238
-      },
       {
         "d": "21/10",
         "iso": "2026-10-21",
@@ -165,12 +160,17 @@
       {
         "d": "27/11",
         "iso": "2026-11-27",
-        "v": 5.5582
+        "v": 5.5569
+      },
+      {
+        "d": "30/11",
+        "iso": "2026-11-30",
+        "v": 5.5617
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "18:35",
+    "hora": "08:56",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -760,24 +760,24 @@
       "diasEta": 76
     },
     {
-      "embarque": "TEMU180",
-      "codProjeto": "TL-00118",
-      "projeto": "Projeto Vilomix",
+      "embarque": "TEMU184",
+      "codProjeto": "",
+      "projeto": "Projeto San Bernardo l",
       "fornecedor": "Temu",
       "destino": "Asuncion",
       "qtdCntr": 0,
       "tipoCntr": "",
-      "pedido": "99-00691",
-      "invoice": "26TM0925",
+      "pedido": "",
+      "invoice": "26TM0936",
       "abertura": "20/11/2026",
       "diasAbertura": -10,
       "status": "EM PRODUÇÃO",
-      "prontidao": null,
+      "prontidao": "05/12/2026",
       "etd": null,
       "eta": null,
       "etdConf": null,
       "etaConf": null,
-      "diasProntidao": null,
+      "diasProntidao": 5,
       "diasEtd": null,
       "diasEta": null
     },
@@ -804,24 +804,24 @@
       "diasEta": null
     },
     {
-      "embarque": "TEMU184",
-      "codProjeto": "",
-      "projeto": "Projeto San Bernardo l",
+      "embarque": "TEMU180",
+      "codProjeto": "TL-00118",
+      "projeto": "Projeto Vilomix",
       "fornecedor": "Temu",
       "destino": "Asuncion",
       "qtdCntr": 0,
       "tipoCntr": "",
-      "pedido": "",
-      "invoice": "26TM0936",
+      "pedido": "99-00691",
+      "invoice": "26TM0925",
       "abertura": "20/11/2026",
       "diasAbertura": -10,
       "status": "EM PRODUÇÃO",
-      "prontidao": "05/12/2026",
+      "prontidao": null,
       "etd": null,
       "eta": null,
       "etdConf": null,
       "etaConf": null,
-      "diasProntidao": 5,
+      "diasProntidao": null,
       "diasEtd": null,
       "diasEta": null
     },
