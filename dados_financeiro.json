@@ -1,5 +1,5 @@
 {
-  "geradoEm": "29/11/2026 11:34",
+  "geradoEm": "30/11/2026 08:00",
   "kpis": {
     "totalGeral": 290000.0,
     "totalSemana": 0,
@@ -17,15 +17,15 @@
       "projeto": "Estoque Temu 1",
       "codProjeto": "TL-00111",
       "embarque": "TEMU140",
-      "status": "SOBRE AGUAS",
+      "status": "ATRACADO",
       "cif": 373000.0,
       "impostos": 121000.0,
       "despesas": 62000.0,
       "frete": 107000.0,
       "totalCambio": 556000.0,
       "totalChegada": 290000.0,
-      "previsao": "24/11/2026",
-      "diasChegada": -5,
+      "previsao": "28/11/2026",
+      "diasChegada": -2,
       "semanaLabel": "Atrasado"
     },
     {

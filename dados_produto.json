@@ -1,5 +1,5 @@
 {
-  "geradoEm": "29/11/2026 11:34",
+  "geradoEm": "30/11/2026 08:00",
   "total": 79,
   "ativos": 46,
   "itens": [
@@ -592,10 +592,10 @@
       "qtdCntr": 3,
       "tipoCntr": "40HC",
       "etd": "15/10/2026",
-      "eta": "24/11/2026",
-      "entrega": "04/12/2026",
-      "etaIso": "2026-11-24",
-      "status": "SOBRE AGUAS",
+      "eta": "28/11/2026",
+      "entrega": "08/12/2026",
+      "etaIso": "2026-11-28",
+      "status": "ATRACADO",
       "ativo": true
     },
     {
@@ -678,7 +678,7 @@
       "tipoCntr": "40HC",
       "etd": "06/11/2026",
       "eta": "15/12/2026",
-      "entrega": null,
+      "entrega": "27/12/2026",
       "etaIso": "2026-12-15",
       "status": "SOBRE AGUAS",
       "ativo": true
@@ -698,6 +698,23 @@
       "entrega": "09/01/2027",
       "etaIso": "2027-01-02",
       "status": "SOBRE AGUAS",
+      "ativo": true
+    },
+    {
+      "produto": "T60 FEEDING SYSTEM - 99-00219 COLLECTIVE GESTATION MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00220 CHAIN DISK MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00223 INDIVIDUAL GESTATION MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00585 AutoSOW - 1",
+      "projeto": "Projeto Miotto",
+      "codProjeto": "TL-00120",
+      "embarque": "TEMU148-2",
+      "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
+      "fornecedor": "Temu",
+      "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872",
+      "qtdCntr": 2,
+      "tipoCntr": "2x40hc",
+      "etd": "29/11/2026",
+      "eta": null,
+      "entrega": "12/01/1900",
+      "etaIso": null,
+      "status": "VISTORIA",
       "ativo": true
     },
     {
@@ -749,23 +766,6 @@
       "entrega": "22/03/2027",
       "etaIso": "2027-03-10",
       "status": "EM PRODUÇÃO",
-      "ativo": true
-    },
-    {
-      "produto": "T60 FEEDING SYSTEM - 99-00219 COLLECTIVE GESTATION MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00220 CHAIN DISK MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00223 INDIVIDUAL GESTATION MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00585 AutoSOW - 1",
-      "projeto": "Projeto Miotto",
-      "codProjeto": "TL-00120",
-      "embarque": "TEMU148-2",
-      "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
-      "fornecedor": "Temu",
-      "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872",
-      "qtdCntr": 2,
-      "tipoCntr": "2x40hc",
-      "etd": "29/11/2026",
-      "eta": null,
-      "entrega": "12/01/1900",
-      "etaIso": null,
-      "status": "VISTORIA",
       "ativo": true
     },
     {
@@ -867,6 +867,23 @@
       "eta": "05/03/2027",
       "entrega": "17/03/2027",
       "etaIso": "2027-03-05",
+      "status": "EM PRODUÇÃO",
+      "ativo": true
+    },
+    {
+      "produto": "- TEC120-ONCON CONTROLLER - Controladores 3 unds I Mala marcio",
+      "projeto": "Projeto Agroter",
+      "codProjeto": "TL-00101",
+      "embarque": "TEMU164",
+      "pedido": "99-00151",
+      "fornecedor": "Temu",
+      "invoice": "25TM0571-1",
+      "qtdCntr": 0,
+      "tipoCntr": "AIR",
+      "etd": "30/11/2026",
+      "eta": "04/12/2026",
+      "entrega": "04/12/2026",
+      "etaIso": "2026-12-04",
       "status": "EM PRODUÇÃO",
       "ativo": true
     },
@@ -1020,23 +1037,6 @@
       "eta": "20/03/2027",
       "entrega": "30/03/2027",
       "etaIso": "2027-03-20",
-      "status": "EM PRODUÇÃO",
-      "ativo": true
-    },
-    {
-      "produto": "- TEC120-ONCON CONTROLLER - Controladores 3 unds I Mala marcio",
-      "projeto": "Projeto Agroter",
-      "codProjeto": "TL-00101",
-      "embarque": "TEMU164",
-      "pedido": "99-00151",
-      "fornecedor": "Temu",
-      "invoice": "25TM0571-1",
-      "qtdCntr": 0,
-      "tipoCntr": "AIR",
-      "etd": "30/11/2026",
-      "eta": "04/12/2026",
-      "entrega": "04/12/2026",
-      "etaIso": "2026-12-04",
       "status": "EM PRODUÇÃO",
       "ativo": true
     },

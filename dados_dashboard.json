@@ -1,15 +1,16 @@
 {
-  "geradoEm": "29/11/2026 11:34",
+  "geradoEm": "30/11/2026 08:00",
   "kpis": {
     "totalProjetos": 18,
-    "totalContainers": 19,
-    "etd7dias": 6,
+    "totalContainers": 16,
+    "etd7dias": 5,
     "chegando10dias": 3
   },
   "statusCounts": {
     "FINALIZADO": 33,
     "DESEMBRAÇO": 2,
-    "SOBRE AGUAS": 6,
+    "ATRACADO": 1,
+    "SOBRE AGUAS": 5,
     "VISTORIA": 8,
     "EM PRODUÇÃO": 29,
     "": 1
@@ -24,26 +25,6 @@
     "Hontech": 1
   },
   "proximosETD": [
-    {
-      "embarque": "TEMU148-2",
-      "codProjeto": "TL-00120",
-      "projeto": "Projeto Miotto",
-      "fornecedor": "Temu",
-      "destino": "Navegantes",
-      "qtdCntr": 2,
-      "tipoCntr": "2x40hc",
-      "prontidao": "2026-11-12 00:00:00",
-      "etd": "29/11/2026",
-      "eta": null,
-      "status": "VISTORIA",
-      "statusOp": "Prontidão e ETD OK",
-      "etd7dias": true,
-      "chegando10": false,
-      "observacoes": "",
-      "invoice": "26TM0867\n26TM0868\n26TM0869\n26TM0872",
-      "pedido": "99-00219\n99-00220 \n99-00223\n99-00585",
-      "abertura": null
-    },
     {
       "embarque": "TEMU156-B",
       "codProjeto": "TL-00117",
@@ -143,6 +124,26 @@
       "invoice": "SH-ZXH-261016-A",
       "pedido": "99-00313\n99-00314\n99-00315",
       "abertura": "16/10/2026"
+    },
+    {
+      "embarque": "TEMU150-1",
+      "codProjeto": "TL-00117",
+      "projeto": "Projeto San Bernardo lll",
+      "fornecedor": "Honesty",
+      "destino": "Asuncion",
+      "qtdCntr": 12,
+      "tipoCntr": "40hc",
+      "prontidao": "2026-11-25 00:00:00",
+      "etd": "10/12/2026",
+      "eta": "10/03/2027",
+      "status": "EM PRODUÇÃO",
+      "statusOp": "Prontidão e ETD OK",
+      "etd7dias": false,
+      "chegando10": false,
+      "observacoes": "",
+      "invoice": "SH-ZXH-261009-A",
+      "pedido": "99-00122",
+      "abertura": "16/10/2026"
     }
   ],
   "proximosETA": [
@@ -221,7 +222,7 @@
       "statusOp": "Prontidão e ETD OK",
       "etd7dias": false,
       "chegando10": false,
-      "observacoes": "",
+      "observacoes": "ABRIR PROCESSO COM DESPACHANTE",
       "invoice": "26TM0870\n26TM0871\namostra - hontech\n26TM0901",
       "pedido": "99-00224\n99-0022526\nTM0901 (sem pedido feito)",
       "abertura": "10/11/2026"
@@ -958,8 +959,8 @@
       "tipoCntr": "40HC",
       "prontidao": "2026-09-11 00:00:00",
       "etd": "15/10/2026",
-      "eta": "24/11/2026",
-      "status": "SOBRE AGUAS",
+      "eta": "28/11/2026",
+      "status": "ATRACADO",
       "statusOp": "Prontidão e ETD OK",
       "etd7dias": false,
       "chegando10": false,
@@ -1063,7 +1064,7 @@
       "statusOp": "Prontidão e ETD OK",
       "etd7dias": false,
       "chegando10": false,
-      "observacoes": "",
+      "observacoes": "ABRIR PROCESSO COM DESPACHANTE",
       "invoice": "26TM0870\n26TM0871\namostra - hontech\n26TM0901",
       "pedido": "99-00224\n99-0022526\nTM0901 (sem pedido feito)",
       "abertura": "10/11/2026"
@@ -1087,6 +1088,26 @@
       "invoice": "TEMU148\nSH-ZXH-260917\nTEMU137\nSH-ZXH-260714\n\n4 Units Auto Sow\nTEMU142\nSH-ZXH-260814\nTEMU144\nSH-ZXH-260811\nTEMU151\nGRAMPO\nTEMU151\nCOMEDOURO\nTEMU148\nFRD2026092301",
       "pedido": "99-00585",
       "abertura": "15/09/2026"
+    },
+    {
+      "embarque": "TEMU148-2",
+      "codProjeto": "TL-00120",
+      "projeto": "Projeto Miotto",
+      "fornecedor": "Temu",
+      "destino": "Navegantes",
+      "qtdCntr": 2,
+      "tipoCntr": "2x40hc",
+      "prontidao": "2026-11-12 00:00:00",
+      "etd": "29/11/2026",
+      "eta": null,
+      "status": "VISTORIA",
+      "statusOp": "Prontidão e ETD OK",
+      "etd7dias": false,
+      "chegando10": false,
+      "observacoes": "",
+      "invoice": "26TM0867\n26TM0868\n26TM0869\n26TM0872",
+      "pedido": "99-00219\n99-00220 \n99-00223\n99-00585",
+      "abertura": null
     },
     {
       "embarque": "TEMU156-B",
@@ -1147,26 +1168,6 @@
       "invoice": "SH-ZXH-261009-A",
       "pedido": "99-00122",
       "abertura": "16/10/2026"
-    },
-    {
-      "embarque": "TEMU148-2",
-      "codProjeto": "TL-00120",
-      "projeto": "Projeto Miotto",
-      "fornecedor": "Temu",
-      "destino": "Navegantes",
-      "qtdCntr": 2,
-      "tipoCntr": "2x40hc",
-      "prontidao": "2026-11-12 00:00:00",
-      "etd": "29/11/2026",
-      "eta": null,
-      "status": "VISTORIA",
-      "statusOp": "Prontidão e ETD OK",
-      "etd7dias": true,
-      "chegando10": false,
-      "observacoes": "",
-      "invoice": "26TM0867\n26TM0868\n26TM0869\n26TM0872",
-      "pedido": "99-00219\n99-00220 \n99-00223\n99-00585",
-      "abertura": null
     },
     {
       "embarque": "TEMU138",
@@ -1287,6 +1288,26 @@
       "invoice": "SH-ZXH-261016-A",
       "pedido": "99-00313\n99-00314\n99-00315",
       "abertura": "16/10/2026"
+    },
+    {
+      "embarque": "TEMU164",
+      "codProjeto": "TL-00101",
+      "projeto": "Projeto Agroter",
+      "fornecedor": "Temu",
+      "destino": "RS",
+      "qtdCntr": 0,
+      "tipoCntr": "AIR",
+      "prontidao": "2026-12-12 00:00:00",
+      "etd": "30/11/2026",
+      "eta": "04/12/2026",
+      "status": "EM PRODUÇÃO",
+      "statusOp": "Prontidão e ETD OK",
+      "etd7dias": true,
+      "chegando10": true,
+      "observacoes": "",
+      "invoice": "25TM0571-1",
+      "pedido": "99-00151",
+      "abertura": "28/10/2026"
     },
     {
       "embarque": "TEMU149",
@@ -1467,26 +1488,6 @@
       "invoice": "26TM0896",
       "pedido": "99-00122",
       "abertura": "19/10/2026"
-    },
-    {
-      "embarque": "TEMU164",
-      "codProjeto": "TL-00101",
-      "projeto": "Projeto Agroter",
-      "fornecedor": "Temu",
-      "destino": "RS",
-      "qtdCntr": 0,
-      "tipoCntr": "AIR",
-      "prontidao": "2026-12-12 00:00:00",
-      "etd": "30/11/2026",
-      "eta": "04/12/2026",
-      "status": "EM PRODUÇÃO",
-      "statusOp": "Prontidão e ETD OK",
-      "etd7dias": true,
-      "chegando10": true,
-      "observacoes": "",
-      "invoice": "25TM0571-1",
-      "pedido": "99-00151",
-      "abertura": "28/10/2026"
     },
     {
       "embarque": "TEMU175",
