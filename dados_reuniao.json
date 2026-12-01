@@ -1,5 +1,5 @@
 {
-  "geradoEm": "01/12/2026 11:00",
+  "geradoEm": "01/12/2026 11:34",
   "hoje": "01/12/2026",
   "limChegada": "16/12/2026",
   "limProntidao": "16/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.5815,
+    "atual": 5.5871,
     "data": "01/12/2026",
-    "variacao": 0.013,
-    "variacaoPct": 0.23,
+    "variacao": 0.0186,
+    "variacaoPct": 0.33,
     "min": 4.9648,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "01/12",
         "iso": "2026-12-01",
-        "v": 5.5815
+        "v": 5.5871
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "10:57",
+    "hora": "11:28",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -906,6 +906,30 @@
     ],
     "etaVencido": [
       {
+        "embarque": "TEMU148-2",
+        "codProjeto": "TL-00120",
+        "projeto": "Projeto Miotto",
+        "fornecedor": "Temu",
+        "destino": "Navegantes",
+        "qtdCntr": 2,
+        "tipoCntr": "2x40hc",
+        "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
+        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872",
+        "abertura": null,
+        "diasAbertura": null,
+        "status": "VISTORIA",
+        "prontidao": "12/11/2026",
+        "etd": "03/12/2026",
+        "eta": "17/01/2026",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
+        "diasProntidao": -19,
+        "diasEtd": 2,
+        "diasEta": -318,
+        "acao": "Chegada confirmada: atualizar o status",
+        "acaoTipo": "atualizar"
+      },
+      {
         "embarque": "TEMU146",
         "codProjeto": "TL-00099",
         "projeto": "Projeto San Bernardo l",
@@ -1396,8 +1420,9 @@
       "prioridade": "alta",
       "titulo": "Atualizar status de chegadas",
       "detalhe": "ETA venceu há mais de 5 dias e o processo continua sem finalizar.",
-      "qtd": 2,
+      "qtd": 3,
       "itens": [
+        "TEMU148-2",
         "TEMU146",
         "TEMU136 / TEMU134-2"
       ]

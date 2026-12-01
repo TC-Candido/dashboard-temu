@@ -1,5 +1,5 @@
 {
-  "geradoEm": "01/12/2026 11:00",
+  "geradoEm": "01/12/2026 11:34",
   "kpis": {
     "totalProjetos": 18,
     "totalContainers": 16,
@@ -55,7 +55,7 @@
       "tipoCntr": "2x40hc",
       "prontidao": "2026-11-12 00:00:00",
       "etd": "03/12/2026",
-      "eta": null,
+      "eta": "17/01/2026",
       "status": "VISTORIA",
       "statusOp": "Prontidão e ETD OK",
       "etd7dias": true,
@@ -1119,7 +1119,7 @@
       "tipoCntr": "2x40hc",
       "prontidao": "2026-11-12 00:00:00",
       "etd": "03/12/2026",
-      "eta": null,
+      "eta": "17/01/2026",
       "status": "VISTORIA",
       "statusOp": "Prontidão e ETD OK",
       "etd7dias": true,

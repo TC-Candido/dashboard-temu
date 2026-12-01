@@ -1,5 +1,5 @@
 {
-  "geradoEm": "01/12/2026 11:00",
+  "geradoEm": "01/12/2026 11:34",
   "total": 78,
   "ativos": 45,
   "itens": [
@@ -728,9 +728,9 @@
       "qtdCntr": 2,
       "tipoCntr": "2x40hc",
       "etd": "03/12/2026",
-      "eta": null,
-      "entrega": "12/01/1900",
-      "etaIso": null,
+      "eta": "17/01/2026",
+      "entrega": "29/01/2026",
+      "etaIso": "2026-01-17",
       "status": "VISTORIA",
       "ativo": true
     },
