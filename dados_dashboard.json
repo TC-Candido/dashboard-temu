@@ -1,5 +1,5 @@
 {
-  "geradoEm": "02/12/2026 16:00",
+  "geradoEm": "02/12/2026 16:34",
   "kpis": {
     "totalProjetos": 18,
     "totalContainers": 16,
@@ -1365,7 +1365,7 @@
       "etd7dias": false,
       "chegando10": false,
       "observacoes": "",
-      "invoice": "26TM0928\n26TM0926\n26TM0934\nWUSEN20261127\n26MTAZU017\nTEMU171\nSH-ZXH-261029\nReferenceNumberP00056",
+      "invoice": "26TM0928\n26TM0926\n26TM0934\n26TM0941\nWUSEN20261127\n26MTAZU017\nTEMU171\nSH-ZXH-261029\nReferenceNumberP00056",
       "pedido": "AMOSTRA\nshow room",
       "abertura": "20/11/2026"
     },

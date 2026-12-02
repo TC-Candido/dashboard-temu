@@ -1,5 +1,5 @@
 {
-  "geradoEm": "02/12/2026 16:00",
+  "geradoEm": "02/12/2026 16:34",
   "hoje": "02/12/2026",
   "limChegada": "17/12/2026",
   "limProntidao": "17/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.5736,
+    "atual": 5.5761,
     "data": "02/12/2026",
-    "variacao": -0.0188,
-    "variacaoPct": -0.34,
+    "variacao": -0.0163,
+    "variacaoPct": -0.29,
     "min": 4.9648,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "02/12",
         "iso": "2026-12-02",
-        "v": 5.5736
+        "v": 5.5761
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "15:59",
+    "hora": "16:24",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -656,7 +656,7 @@
       "qtdCntr": 1,
       "tipoCntr": "40HC",
       "pedido": "AMOSTRA / show room",
-      "invoice": "26TM0928 / 26TM0926 / 26TM0934 / WUSEN20261127 / 26MTAZU017 / TEMU171 / SH-ZXH-261029 / ReferenceNumberP00056",
+      "invoice": "26TM0928 / 26TM0926 / 26TM0934 / 26TM0941 / WUSEN20261127 / 26MTAZU017 / TEMU171 / SH-ZXH-261029 / ReferenceNumberP00056",
       "abertura": "20/11/2026",
       "diasAbertura": -12,
       "status": "EM PRODUÇÃO",
