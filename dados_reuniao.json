@@ -1,5 +1,5 @@
 {
-  "geradoEm": "02/12/2026 13:00",
+  "geradoEm": "02/12/2026 13:34",
   "hoje": "02/12/2026",
   "limChegada": "17/12/2026",
   "limProntidao": "17/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.5906,
+    "atual": 5.5831,
     "data": "02/12/2026",
-    "variacao": -0.0018,
-    "variacaoPct": -0.03,
+    "variacao": -0.0093,
+    "variacaoPct": -0.17,
     "min": 4.9648,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "02/12",
         "iso": "2026-12-02",
-        "v": 5.5906
+        "v": 5.5831
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "12:57",
+    "hora": "13:25",
     "desatualizado": false
   },
   "coresLidas": true,
