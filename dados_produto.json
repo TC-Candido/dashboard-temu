@@ -1,5 +1,5 @@
 {
-  "geradoEm": "03/12/2026 20:00",
+  "geradoEm": "03/12/2026 20:34",
   "total": 78,
   "ativos": 45,
   "itens": [
@@ -582,23 +582,6 @@
       "ativo": true
     },
     {
-      "produto": "- TEC120-ONCON CONTROLLER - Controladores 3 unds I Mala marcio",
-      "projeto": "Projeto Agroter",
-      "codProjeto": "TL-00101",
-      "embarque": "TEMU164",
-      "pedido": "99-00151",
-      "fornecedor": "Temu",
-      "invoice": "25TM0571-1",
-      "qtdCntr": 0,
-      "tipoCntr": "AIR",
-      "etd": "30/11/2026",
-      "eta": "04/12/2026",
-      "entrega": "04/12/2026",
-      "etaIso": "2026-12-04",
-      "status": "EM PRODUÇÃO",
-      "ativo": true
-    },
-    {
       "produto": "26TM0672 / Cooling Pad System - Boa Fé / Exhaust Fans - BOA Fé / 26TM0748 / Exhaust Fan Shutter Fastener / TEMU141 l 26TM0820 / Double-sided ventilation window 1000 pc / Single-sided roof ventilation window 200 pc / TEMU145 l 26TM0833 / PVC PIPE 60*4*1500MM = 10 pç / 01070056 FUNNEL 60MM = 10 pc / 01210003-V2 AUTODOS BASICO 10L=10 / 0207ZC0183 - L TYPE MOUNTING BAR L=6M / 40*40*3MM HDG - 100pc / 07010742 ONCON CON080 Antena+leitor FDX = 10 / TEMU140 l 26TM0836 / 01.018.02100 Exhaust fans 220V/60Hz - 90pc / 01.018.02101 Exhaust fans 380V/60Hz - 90pc",
       "projeto": "Estoque Temu 1",
       "codProjeto": "TL-00111",
@@ -643,9 +626,9 @@
       "qtdCntr": 8,
       "tipoCntr": "7*40hc / 1*20GP",
       "etd": "17/09/2026",
-      "eta": "28/11/2026",
-      "entrega": "10/12/2026",
-      "etaIso": "2026-11-28",
+      "eta": "07/12/2026",
+      "entrega": "19/12/2026",
+      "etaIso": "2026-12-07",
       "status": "SOBRE AGUAS",
       "ativo": true
     },
@@ -718,6 +701,23 @@
       "ativo": true
     },
     {
+      "produto": "- TEC120-ONCON CONTROLLER - Controladores 3 unds I Mala marcio",
+      "projeto": "Projeto Agroter",
+      "codProjeto": "TL-00101",
+      "embarque": "TEMU164",
+      "pedido": "99-00151",
+      "fornecedor": "Temu",
+      "invoice": "25TM0571-1",
+      "qtdCntr": 0,
+      "tipoCntr": "AIR",
+      "etd": "30/11/2026",
+      "eta": "04/12/2026",
+      "entrega": "04/12/2026",
+      "etaIso": "2026-12-04",
+      "status": "EM PRODUÇÃO",
+      "ativo": true
+    },
+    {
       "produto": "T60 FEEDING SYSTEM - 99-00219 COLLECTIVE GESTATION MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00220 CHAIN DISK MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00223 INDIVIDUAL GESTATION MIOTTO FARM - 1 / T60 FEEDING SYSTEM - 99-00585 AutoSOW - 1",
       "projeto": "Projeto Miotto",
       "codProjeto": "TL-00120",
@@ -761,7 +761,7 @@
       "invoice": "O-046401",
       "qtdCntr": 0,
       "tipoCntr": "",
-      "etd": "03/12/2026",
+      "etd": "06/12/2026",
       "eta": "09/01/2027",
       "entrega": "19/01/2027",
       "etaIso": "2027-01-09",

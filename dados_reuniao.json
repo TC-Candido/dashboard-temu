@@ -1,5 +1,5 @@
 {
-  "geradoEm": "03/12/2026 20:00",
+  "geradoEm": "03/12/2026 20:34",
   "hoje": "03/12/2026",
   "limChegada": "18/12/2026",
   "limProntidao": "18/12/2026",
@@ -176,17 +176,17 @@
   "coresLidas": true,
   "avisosCores": [],
   "kpis": {
-    "chegandoQtd": 2,
+    "chegandoQtd": 3,
     "provisao15": 0,
     "prontidaoQtd": 12,
     "confirmarQtd": 2,
     "prontosSemEtd": 5,
-    "faltandoQtd": 16,
+    "faltandoQtd": 17,
     "semDadosQtd": 1,
     "abertosQtd": 3,
-    "chegaramQtd": 4,
+    "chegaramQtd": 3,
     "prontidaoMes": 19,
-    "chegandoMes": 2,
+    "chegandoMes": 3,
     "emAndamento": 45,
     "finalizados": 33
   },
@@ -238,6 +238,29 @@
       "diasProntidao": 9,
       "diasEtd": -3,
       "diasEta": 1,
+      "provisao": null
+    },
+    {
+      "embarque": "TEMU134 - 4",
+      "codProjeto": "TL-00100",
+      "projeto": "Projeto San Bernardo ll",
+      "fornecedor": "Temu",
+      "destino": "Asuncion",
+      "qtdCntr": 8,
+      "tipoCntr": "7*40hc / 1*20GP",
+      "pedido": "99-00132",
+      "invoice": "26TM0773-4",
+      "abertura": "27/07/2026",
+      "diasAbertura": -129,
+      "status": "SOBRE AGUAS",
+      "prontidao": "05/09/2026",
+      "etd": "17/09/2026",
+      "eta": "07/12/2026",
+      "etdConf": "confirmado",
+      "etaConf": "confirmado",
+      "diasProntidao": -89,
+      "diasEtd": -77,
+      "diasEta": 4,
       "provisao": null
     },
     {
@@ -808,30 +831,6 @@
       "diasEta": -5,
       "acao": "Chegada confirmada: atualizar o status",
       "acaoTipo": "atualizar"
-    },
-    {
-      "embarque": "TEMU134 - 4",
-      "codProjeto": "TL-00100",
-      "projeto": "Projeto San Bernardo ll",
-      "fornecedor": "Temu",
-      "destino": "Asuncion",
-      "qtdCntr": 8,
-      "tipoCntr": "7*40hc / 1*20GP",
-      "pedido": "99-00132",
-      "invoice": "26TM0773-4",
-      "abertura": "27/07/2026",
-      "diasAbertura": -129,
-      "status": "SOBRE AGUAS",
-      "prontidao": "05/09/2026",
-      "etd": "17/09/2026",
-      "eta": "28/11/2026",
-      "etdConf": "confirmado",
-      "etaConf": "confirmado",
-      "diasProntidao": -89,
-      "diasEtd": -77,
-      "diasEta": -5,
-      "acao": "Chegada confirmada: atualizar o status",
-      "acaoTipo": "atualizar"
     }
   ],
   "alertas": {
@@ -1182,6 +1181,32 @@
         ]
       },
       {
+        "embarque": "TEMU134 - 4",
+        "codProjeto": "TL-00100",
+        "projeto": "Projeto San Bernardo ll",
+        "fornecedor": "Temu",
+        "destino": "Asuncion",
+        "qtdCntr": 8,
+        "tipoCntr": "7*40hc / 1*20GP",
+        "pedido": "99-00132",
+        "invoice": "26TM0773-4",
+        "abertura": "27/07/2026",
+        "diasAbertura": -129,
+        "status": "SOBRE AGUAS",
+        "prontidao": "05/09/2026",
+        "etd": "17/09/2026",
+        "eta": "07/12/2026",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
+        "diasProntidao": -89,
+        "diasEtd": -77,
+        "diasEta": 4,
+        "provisao": null,
+        "faltas": [
+          "Valor no financeiro"
+        ]
+      },
+      {
         "embarque": "TEMU148-3",
         "codProjeto": "TL-00120",
         "projeto": "Projeto Miotto",
@@ -1246,12 +1271,12 @@
         "diasAbertura": -36,
         "status": "VISTORIA",
         "prontidao": "03/11/2026",
-        "etd": "03/12/2026",
+        "etd": "06/12/2026",
         "eta": "09/01/2027",
         "etdConf": "confirmado",
         "etaConf": "confirmado",
         "diasProntidao": -30,
-        "diasEtd": 0,
+        "diasEtd": 3,
         "diasEta": 37,
         "faltas": [
           "Qtd de containers"
@@ -1441,7 +1466,7 @@
       "prioridade": "media",
       "titulo": "Preencher informações faltando",
       "detalhe": "Processos com dados em branco na planilha (prontidão, ETD, ETA, status ou valor).",
-      "qtd": 16,
+      "qtd": 17,
       "itens": [
         "TEMU121-2",
         "TEMU126-2",
@@ -1451,6 +1476,7 @@
         "TEMU164",
         "TEMU180",
         "TEMU181",
+        "TEMU134 - 4",
         "TEMU148-3",
         "TEMU160",
         "TEMU163",
@@ -1465,9 +1491,10 @@
       "prioridade": "normal",
       "titulo": "Chegadas dos próximos 15 dias",
       "detalhe": "Provisão financeira prevista: R$ 0",
-      "qtd": 2,
+      "qtd": 3,
       "itens": [
         "TEMU164",
+        "TEMU134 - 4",
         "TEMU148-3"
       ]
     },
