@@ -1,5 +1,5 @@
 {
-  "geradoEm": "02/12/2026 22:34",
+  "geradoEm": "03/12/2026 09:50",
   "kpis": {
     "totalGeral": 290000.0,
     "totalSemana": 0,
@@ -25,7 +25,7 @@
       "totalCambio": 556000.0,
       "totalChegada": 290000.0,
       "previsao": "28/11/2026",
-      "diasChegada": -4,
+      "diasChegada": -5,
       "semanaLabel": "Atrasado"
     },
     {
