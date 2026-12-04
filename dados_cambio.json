@@ -1,21 +1,21 @@
 {
-  "geradoEm": "04/12/2026 16:00",
+  "geradoEm": "04/12/2026 16:34",
   "kpis": {
-    "totalSaldo": 2501605.98,
-    "qtdAberto": 81,
+    "totalSaldo": 2925719.73,
+    "qtdAberto": 85,
     "venc30": 0,
     "vencidos": 0
   },
   "fornSaldo": {
-    "Temu": 1402133.22,
-    "Honesty": 836202.29,
-    "TEMU": 245530.74,
+    "Temu": 1405333.22,
+    "Honesty": 936287.67,
+    "TEMU": 566359.11,
     "Hontech": 11966.5,
     "Daltec": 5773.23
   },
   "statusCounts": {
     "Sem prazo - Verificar": 74,
-    "Aguardando 2ª Parcela": 7
+    "Aguardando 2ª Parcela": 11
   },
   "proximos": [],
   "cambios": [
@@ -2377,14 +2377,14 @@
       "embarque": "TEMU149",
       "fornecedor": "Temu",
       "fatura": "26TM0878",
-      "valor": 27370.0,
+      "valor": 30570.0,
       "pct1": 30.0,
       "pago1": 8211.0,
       "pct2": 70.0,
-      "pago2": 19159.0,
+      "pago2": 22359.0,
       "pct3": 0,
       "pago3": 0,
-      "saldo": 19159.0,
+      "saldo": 22359.0,
       "statusCambio": "Aguardando 2ª Parcela",
       "previsao": null,
       "previsaoDias": null,
@@ -2489,12 +2489,12 @@
       "pago2": 82270.83,
       "pct3": 0,
       "pago3": 0,
-      "saldo": 0.0,
-      "statusCambio": "Pago Total",
+      "saldo": 82270.83,
+      "statusCambio": "Aguardando 2ª Parcela",
       "previsao": null,
       "previsaoDias": null,
       "previsaoLabel": null,
-      "statusVenc": "Quitado",
+      "statusVenc": "Sem previsão",
       "pagoEUA": 0
     },
     {
@@ -2510,12 +2510,12 @@
       "pago2": 119278.77,
       "pct3": 0,
       "pago3": 0,
-      "saldo": 0.0,
-      "statusCambio": "Pago Total",
+      "saldo": 119278.77,
+      "statusCambio": "Aguardando 2ª Parcela",
       "previsao": null,
       "previsaoDias": null,
       "previsaoLabel": null,
-      "statusVenc": "Quitado",
+      "statusVenc": "Sem previsão",
       "pagoEUA": 0
     },
     {
@@ -2531,12 +2531,12 @@
       "pago2": 119278.77,
       "pct3": 0,
       "pago3": 0,
-      "saldo": 0.0,
-      "statusCambio": "Pago Total",
+      "saldo": 119278.77,
+      "statusCambio": "Aguardando 2ª Parcela",
       "previsao": null,
       "previsaoDias": null,
       "previsaoLabel": null,
-      "statusVenc": "Quitado",
+      "statusVenc": "Sem previsão",
       "pagoEUA": 0
     },
     {
@@ -2552,12 +2552,12 @@
       "pago2": 100085.38,
       "pct3": 0,
       "pago3": 0,
-      "saldo": 0.0,
-      "statusCambio": "Pago Total",
+      "saldo": 100085.38,
+      "statusCambio": "Aguardando 2ª Parcela",
       "previsao": null,
       "previsaoDias": null,
       "previsaoLabel": null,
-      "statusVenc": "Quitado",
+      "statusVenc": "Sem previsão",
       "pagoEUA": 0
     },
     {
