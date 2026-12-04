@@ -1,5 +1,5 @@
 {
-  "geradoEm": "04/12/2026 11:00",
+  "geradoEm": "04/12/2026 11:34",
   "hoje": "04/12/2026",
   "limChegada": "19/12/2026",
   "limProntidao": "19/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.6925,
+    "atual": 5.6912,
     "data": "04/12/2026",
-    "variacao": 0.0324,
-    "variacaoPct": 0.57,
+    "variacao": 0.0311,
+    "variacaoPct": 0.55,
     "min": 5.3462,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "04/12",
         "iso": "2026-12-04",
-        "v": 5.6925
+        "v": 5.6912
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "10:54",
+    "hora": "11:28",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -334,15 +334,15 @@
       "diasEta": 103
     },
     {
-      "embarque": "TEMU160",
+      "embarque": "TEMU150-2",
       "codProjeto": "TL-00117",
       "projeto": "Projeto San Bernardo lll",
       "fornecedor": "Honesty",
       "destino": "Asuncion",
-      "qtdCntr": 0,
-      "tipoCntr": "40HC",
-      "pedido": "99-00353 / 99-00355 / 99-00304",
-      "invoice": "SH-ZXH-261021",
+      "qtdCntr": 6,
+      "tipoCntr": "40hc",
+      "pedido": "99-00122",
+      "invoice": "SH-ZXH-261009-B",
       "abertura": "31/10/2026",
       "diasAbertura": -34,
       "status": "EM PRODUÇÃO",
@@ -356,15 +356,15 @@
       "diasEta": 106
     },
     {
-      "embarque": "TEMU150-2",
+      "embarque": "TEMU160",
       "codProjeto": "TL-00117",
       "projeto": "Projeto San Bernardo lll",
       "fornecedor": "Honesty",
       "destino": "Asuncion",
-      "qtdCntr": 6,
-      "tipoCntr": "40hc",
-      "pedido": "99-00122",
-      "invoice": "SH-ZXH-261009-B",
+      "qtdCntr": 0,
+      "tipoCntr": "40HC",
+      "pedido": "99-00353 / 99-00355 / 99-00304",
+      "invoice": "SH-ZXH-261021",
       "abertura": "31/10/2026",
       "diasAbertura": -34,
       "status": "EM PRODUÇÃO",
@@ -1563,8 +1563,8 @@
       "itens": [
         "TEMU155",
         "TEMU174",
-        "TEMU160",
         "TEMU150-2",
+        "TEMU160",
         "TEMU157",
         "TEMU164",
         "TEMU175",
@@ -2084,8 +2084,8 @@
           "itens": [
             "TEMU155",
             "TEMU174",
-            "TEMU160",
             "TEMU150-2",
+            "TEMU160",
             "TEMU157",
             "TEMU164",
             "TEMU175",

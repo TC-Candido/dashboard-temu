@@ -1,5 +1,5 @@
 {
-  "geradoEm": "04/12/2026 11:00",
+  "geradoEm": "04/12/2026 11:34",
   "total": 78,
   "ativos": 45,
   "itens": [
@@ -922,6 +922,23 @@
       "ativo": true
     },
     {
+      "produto": "Gestation Cage - 7260 cages / Segunda remessa com 2420 gaiolas de gestação, 6*40HC, data estimativa de entrega 10 de dezembro.",
+      "projeto": "Projeto San Bernardo lll",
+      "codProjeto": "TL-00117",
+      "embarque": "TEMU150-2",
+      "pedido": "99-00122",
+      "fornecedor": "Honesty",
+      "invoice": "SH-ZXH-261009-B",
+      "qtdCntr": 6,
+      "tipoCntr": "40hc",
+      "etd": "20/12/2026",
+      "eta": "20/03/2027",
+      "entrega": "01/04/2027",
+      "etaIso": "2027-03-20",
+      "status": "EM PRODUÇÃO",
+      "ativo": true
+    },
+    {
       "produto": "Stainless Steel Screen / Funil e dispenser / Farrowing Crate / Individual Gestation Cage / Group Gestation Cage / Plastic Cooling Pad 1.8x0.6x0.15m / 1/2Pig push nipple drinker / New shutter with stainless steel brackets / PVC Panel / ABS Feeder / Heating Device",
       "projeto": "Amostra",
       "codProjeto": "TL-99999",
@@ -1003,23 +1020,6 @@
       "eta": "17/03/2027",
       "entrega": "27/03/2027",
       "etaIso": "2027-03-17",
-      "status": "EM PRODUÇÃO",
-      "ativo": true
-    },
-    {
-      "produto": "Gestation Cage - 7260 cages / Segunda remessa com 2420 gaiolas de gestação, 6*40HC, data estimativa de entrega 10 de dezembro.",
-      "projeto": "Projeto San Bernardo lll",
-      "codProjeto": "TL-00117",
-      "embarque": "TEMU150-2",
-      "pedido": "99-00122",
-      "fornecedor": "Honesty",
-      "invoice": "SH-ZXH-261009-B",
-      "qtdCntr": 6,
-      "tipoCntr": "40hc",
-      "etd": "20/12/2026",
-      "eta": "20/03/2027",
-      "entrega": "01/04/2027",
-      "etaIso": "2027-03-20",
       "status": "EM PRODUÇÃO",
       "ativo": true
     },
