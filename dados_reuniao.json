@@ -1,5 +1,5 @@
 {
-  "geradoEm": "04/12/2026 14:34",
+  "geradoEm": "04/12/2026 15:00",
   "hoje": "04/12/2026",
   "limChegada": "19/12/2026",
   "limProntidao": "19/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.6791,
+    "atual": 5.6845,
     "data": "04/12/2026",
-    "variacao": 0.019,
-    "variacaoPct": 0.34,
+    "variacao": 0.0244,
+    "variacaoPct": 0.43,
     "min": 5.3462,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "04/12",
         "iso": "2026-12-04",
-        "v": 5.6791
+        "v": 5.6845
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "14:30",
+    "hora": "14:52",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -272,7 +272,7 @@
       "qtdCntr": 1,
       "tipoCntr": "40HC",
       "pedido": "99-00224 / 99-0022526 / TM0901 (sem pedido feito)",
-      "invoice": "26TM0870 / 26TM0871 / amostra - hontech / 26TM0901",
+      "invoice": "26TM0870 / 26TM0871",
       "abertura": "10/11/2026",
       "diasAbertura": -24,
       "status": "SOBRE AGUAS",
@@ -892,7 +892,7 @@
         "qtdCntr": 2,
         "tipoCntr": "2x40hc",
         "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
-        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872",
+        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs",
         "abertura": null,
         "diasAbertura": null,
         "status": "VISTORIA",
@@ -932,14 +932,14 @@
         "acaoTipo": "atualizar"
       },
       {
-        "embarque": "TEMU136 / TEMU134-2",
+        "embarque": "TEMU136",
         "codProjeto": "TL-00100",
         "projeto": "Projeto San Bernardo ll",
         "fornecedor": "Temu",
         "destino": "Asuncion",
         "qtdCntr": 1,
         "tipoCntr": "40hc",
-        "pedido": "99-00122 / 99-00132",
+        "pedido": "99-00122 / 99-00132 / TEMU134-2",
         "invoice": "26TM0796 / 26TM0797 / 26TM0804 / 26TM0805 / 26TM0788 / 26TM0789 / 26TM0773-2",
         "abertura": "19/06/2026",
         "diasAbertura": -168,
@@ -1240,7 +1240,7 @@
         "qtdCntr": 1,
         "tipoCntr": "40HC",
         "pedido": "99-00224 / 99-0022526 / TM0901 (sem pedido feito)",
-        "invoice": "26TM0870 / 26TM0871 / amostra - hontech / 26TM0901",
+        "invoice": "26TM0870 / 26TM0871",
         "abertura": "10/11/2026",
         "diasAbertura": -24,
         "status": "SOBRE AGUAS",
@@ -1478,7 +1478,7 @@
       "itens": [
         "TEMU148-2",
         "TEMU146",
-        "TEMU136 / TEMU134-2",
+        "TEMU136",
         "TEMU140"
       ],
       "reuniao": "brasil"
@@ -1727,7 +1727,7 @@
         "qtdCntr": 2,
         "tipoCntr": "2x40hc",
         "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
-        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872",
+        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs",
         "abertura": null,
         "diasAbertura": null,
         "status": "VISTORIA",
@@ -1956,7 +1956,7 @@
           "itens": [
             "TEMU148-2",
             "TEMU146",
-            "TEMU136 / TEMU134-2",
+            "TEMU136",
             "TEMU140"
           ],
           "reuniao": "brasil"
