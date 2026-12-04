@@ -1,21 +1,21 @@
 {
-  "geradoEm": "04/12/2026 15:00",
+  "geradoEm": "04/12/2026 15:34",
   "kpis": {
-    "totalSaldo": 2474371.08,
-    "qtdAberto": 79,
+    "totalSaldo": 2501605.98,
+    "qtdAberto": 81,
     "venc30": 0,
     "vencidos": 0
   },
   "fornSaldo": {
-    "Temu": 1382974.22,
-    "Honesty": 828126.39,
+    "Temu": 1402133.22,
+    "Honesty": 836202.29,
     "TEMU": 245530.74,
     "Hontech": 11966.5,
     "Daltec": 5773.23
   },
   "statusCounts": {
     "Sem prazo - Verificar": 74,
-    "Aguardando 2ª Parcela": 5
+    "Aguardando 2ª Parcela": 7
   },
   "proximos": [],
   "cambios": [
@@ -1578,7 +1578,7 @@
       "codProjeto": "TL-00117",
       "embarque": "TEMU138",
       "fornecedor": "='Follow Up'!E40",
-      "fatura": "TEMU148\nSH-ZXH-260917\nTEMU137\nSH-ZXH-260714\n\n4 Units Auto Sow\nTEMU142\nSH-ZXH-260814\nTEMU144\nSH-ZXH-260811\nTEMU151\nGRAMPO\nTEMU151\nCOMEDOURO\nTEMU148\nFRD2026092301",
+      "fatura": "TEMU148\nSH-ZXH-260917\nTEMU137\nSH-ZXH-260714\n\n4 Units Auto Sow\nTEMU142\nSH-ZXH-260814\nTEMU144\nSH-ZXH-260811\nTEMU151\nGRAMPO\nTEMU151\nCOMEDOURO\nTEMU148",
       "valor": 9734.4,
       "pct1": 30.0,
       "pago1": 2920.32,
@@ -2363,12 +2363,12 @@
       "pago2": 8075.9,
       "pct3": 0,
       "pago3": 0,
-      "saldo": 0.0,
-      "statusCambio": "Pago Total",
+      "saldo": 8075.9,
+      "statusCambio": "Aguardando 2ª Parcela",
       "previsao": null,
       "previsaoDias": null,
       "previsaoLabel": null,
-      "statusVenc": "Quitado",
+      "statusVenc": "Sem previsão",
       "pagoEUA": 0
     },
     {
@@ -2384,12 +2384,12 @@
       "pago2": 19159.0,
       "pct3": 0,
       "pago3": 0,
-      "saldo": 0.0,
-      "statusCambio": "Pago Total",
+      "saldo": 19159.0,
+      "statusCambio": "Aguardando 2ª Parcela",
       "previsao": null,
       "previsaoDias": null,
       "previsaoLabel": null,
-      "statusVenc": "Quitado",
+      "statusVenc": "Sem previsão",
       "pagoEUA": 0
     },
     {

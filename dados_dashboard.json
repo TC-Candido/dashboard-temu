@@ -1,5 +1,5 @@
 {
-  "geradoEm": "04/12/2026 15:00",
+  "geradoEm": "04/12/2026 15:34",
   "kpis": {
     "totalProjetos": 18,
     "totalContainers": 16,
@@ -223,7 +223,7 @@
       "etd7dias": false,
       "chegando10": false,
       "observacoes": "ABRIR PROCESSO COM DESPACHANTE",
-      "invoice": "TEMU148\nSH-ZXH-260917\nTEMU137\nSH-ZXH-260714\n\n4 Units Auto Sow\nTEMU142\nSH-ZXH-260814\nTEMU144\nSH-ZXH-260811\nTEMU151\nGRAMPO\nTEMU151\nCOMEDOURO\nTEMU148\nFRD2026092301",
+      "invoice": "TEMU148\nSH-ZXH-260917\nTEMU137\nSH-ZXH-260714\n\n4 Units Auto Sow\nTEMU142\nSH-ZXH-260814\nTEMU144\nSH-ZXH-260811\nTEMU151\nGRAMPO\nTEMU151\nCOMEDOURO\nTEMU148",
       "pedido": "99-00585",
       "abertura": "15/09/2026"
     },
@@ -1085,7 +1085,7 @@
       "etd7dias": false,
       "chegando10": false,
       "observacoes": "ABRIR PROCESSO COM DESPACHANTE",
-      "invoice": "TEMU148\nSH-ZXH-260917\nTEMU137\nSH-ZXH-260714\n\n4 Units Auto Sow\nTEMU142\nSH-ZXH-260814\nTEMU144\nSH-ZXH-260811\nTEMU151\nGRAMPO\nTEMU151\nCOMEDOURO\nTEMU148\nFRD2026092301",
+      "invoice": "TEMU148\nSH-ZXH-260917\nTEMU137\nSH-ZXH-260714\n\n4 Units Auto Sow\nTEMU142\nSH-ZXH-260814\nTEMU144\nSH-ZXH-260811\nTEMU151\nGRAMPO\nTEMU151\nCOMEDOURO\nTEMU148",
       "pedido": "99-00585",
       "abertura": "15/09/2026"
     },
@@ -1105,7 +1105,7 @@
       "etd7dias": false,
       "chegando10": false,
       "observacoes": "",
-      "invoice": "26TM0867\n26TM0868\n26TM0869\n26TM0872\n25TM0571-2\namostra - hontech\n26TM0901\nHontech - 2 caixas de LEDs",
+      "invoice": "26TM0867\n26TM0868\n26TM0869\n26TM0872\n25TM0571-2\namostra - hontech\n26TM0901\nHontech - 2 caixas de LEDs\nFRD2026092301",
       "pedido": "99-00219\n99-00220 \n99-00223\n99-00585",
       "abertura": null
     },

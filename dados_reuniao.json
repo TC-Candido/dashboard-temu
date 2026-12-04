@@ -1,5 +1,5 @@
 {
-  "geradoEm": "04/12/2026 15:00",
+  "geradoEm": "04/12/2026 15:34",
   "hoje": "04/12/2026",
   "limChegada": "19/12/2026",
   "limProntidao": "19/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.6845,
+    "atual": 5.6872,
     "data": "04/12/2026",
-    "variacao": 0.0244,
-    "variacaoPct": 0.43,
+    "variacao": 0.0271,
+    "variacaoPct": 0.48,
     "min": 5.3462,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "04/12",
         "iso": "2026-12-04",
-        "v": 5.6845
+        "v": 5.6872
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "14:52",
+    "hora": "15:29",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -892,7 +892,7 @@
         "qtdCntr": 2,
         "tipoCntr": "2x40hc",
         "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
-        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs",
+        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs / FRD2026092301",
         "abertura": null,
         "diasAbertura": null,
         "status": "VISTORIA",
@@ -1591,7 +1591,7 @@
         "qtdCntr": 1,
         "tipoCntr": "40hc",
         "pedido": "99-00585",
-        "invoice": "TEMU148 / SH-ZXH-260917 / TEMU137 / SH-ZXH-260714 / 4 Units Auto Sow / TEMU142 / SH-ZXH-260814 / TEMU144 / SH-ZXH-260811 / TEMU151 / GRAMPO / TEMU151 / COMEDOURO / TEMU148 / FRD2026092301",
+        "invoice": "TEMU148 / SH-ZXH-260917 / TEMU137 / SH-ZXH-260714 / 4 Units Auto Sow / TEMU142 / SH-ZXH-260814 / TEMU144 / SH-ZXH-260811 / TEMU151 / GRAMPO / TEMU151 / COMEDOURO / TEMU148",
         "abertura": "15/09/2026",
         "diasAbertura": -80,
         "status": "SOBRE AGUAS",
@@ -1727,7 +1727,7 @@
         "qtdCntr": 2,
         "tipoCntr": "2x40hc",
         "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
-        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs",
+        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs / FRD2026092301",
         "abertura": null,
         "diasAbertura": null,
         "status": "VISTORIA",
