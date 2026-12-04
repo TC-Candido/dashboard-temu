@@ -1,5 +1,5 @@
 {
-  "geradoEm": "03/12/2026 23:00",
+  "geradoEm": "03/12/2026 23:34",
   "hoje": "03/12/2026",
   "limChegada": "18/12/2026",
   "limProntidao": "18/12/2026",
@@ -1412,13 +1412,38 @@
   "pauta": [
     {
       "prioridade": "alta",
+      "titulo": "Bill of Material atrasado",
+      "detalhe": "Já passou o prazo de 5 dias após o embarque e o BOM não foi marcado como recebido. Cobrar o exportador.",
+      "qtd": 3,
+      "itens": [
+        "TEMU137",
+        "TEMU162",
+        "TEMU147"
+      ],
+      "reuniao": "china"
+    },
+    {
+      "prioridade": "media",
+      "titulo": "Pedir Bill of Material",
+      "detalhe": "Embarcou e o prazo de 5 dias ainda está correndo: pedir o BOM ao exportador.",
+      "qtd": 3,
+      "itens": [
+        "TEMU164",
+        "TEMU149",
+        "TEMU148-2"
+      ],
+      "reuniao": "china"
+    },
+    {
+      "prioridade": "alta",
       "titulo": "Confirmar embarque",
       "detalhe": "ETD ainda em vermelho e a data já passou. Confirmar se embarcou e atualizar a planilha.",
       "qtd": 2,
       "itens": [
         "TEMU164",
         "TEMU149"
-      ]
+      ],
+      "reuniao": "china"
     },
     {
       "prioridade": "alta",
@@ -1429,7 +1454,8 @@
         "TEMU148-2",
         "TEMU146",
         "TEMU136 / TEMU134-2"
-      ]
+      ],
+      "reuniao": "brasil"
     },
     {
       "prioridade": "alta",
@@ -1438,7 +1464,8 @@
       "qtd": 1,
       "itens": [
         "TEMU140"
-      ]
+      ],
+      "reuniao": "brasil"
     },
     {
       "prioridade": "media",
@@ -1451,7 +1478,8 @@
         "TEMU126-2",
         "TEMU138",
         "TEMU139"
-      ]
+      ],
+      "reuniao": "china"
     },
     {
       "prioridade": "alta",
@@ -1460,7 +1488,8 @@
       "qtd": 1,
       "itens": [
         "TEMU180"
-      ]
+      ],
+      "reuniao": "china"
     },
     {
       "prioridade": "media",
@@ -1485,7 +1514,8 @@
         "TEMU169",
         "TEMU172",
         "TEMU183"
-      ]
+      ],
+      "reuniao": "brasil"
     },
     {
       "prioridade": "normal",
@@ -1496,7 +1526,8 @@
         "TEMU164",
         "TEMU134 - 4",
         "TEMU148-3"
-      ]
+      ],
+      "reuniao": "brasil"
     },
     {
       "prioridade": "normal",
@@ -1516,7 +1547,532 @@
         "TEMU166",
         "TEMU181",
         "TEMU182"
+      ],
+      "reuniao": "china"
+    }
+  ],
+  "bom": {
+    "prazoDias": 5,
+    "inicio": "07/11/2026",
+    "colunaEncontrada": false,
+    "aviso": null,
+    "itens": [
+      {
+        "embarque": "TEMU137",
+        "codProjeto": "TL-00120",
+        "projeto": "Projeto Miotto + agroter + Estoque + Garantia",
+        "fornecedor": "Honesty",
+        "destino": "Navegantes",
+        "qtdCntr": 1,
+        "tipoCntr": "40hc",
+        "pedido": "99-00585",
+        "invoice": "TEMU148 / SH-ZXH-260917 / TEMU137 / SH-ZXH-260714 / 4 Units Auto Sow / TEMU142 / SH-ZXH-260814 / TEMU144 / SH-ZXH-260811 / TEMU151 / GRAMPO / TEMU151 / COMEDOURO / TEMU148 / FRD2026092301",
+        "abertura": "15/09/2026",
+        "diasAbertura": -79,
+        "status": "SOBRE AGUAS",
+        "prontidao": "25/10/2026",
+        "etd": "10/11/2026",
+        "eta": "02/01/2027",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
+        "diasProntidao": -39,
+        "diasEtd": -23,
+        "diasEta": 30,
+        "prazo": "15/11/2026",
+        "diasPrazo": -18,
+        "situacao": "atrasado",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU162",
+        "codProjeto": "TL-99999",
+        "projeto": "Agroterm, Miotto Farm and Temu Latam Test",
+        "fornecedor": "Faread",
+        "destino": "",
+        "qtdCntr": 0,
+        "tipoCntr": "AIR",
+        "pedido": "AMOSTRA",
+        "invoice": "FRD2026102306",
+        "abertura": "28/10/2026",
+        "diasAbertura": -36,
+        "status": "FINALIZADO",
+        "prontidao": "04/11/2026",
+        "etd": "15/11/2026",
+        "eta": "24/11/2026",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
+        "diasProntidao": -29,
+        "diasEtd": -18,
+        "diasEta": -9,
+        "prazo": "20/11/2026",
+        "diasPrazo": -13,
+        "situacao": "atrasado",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU147",
+        "codProjeto": "TL-00111",
+        "projeto": "Estoque",
+        "fornecedor": "Temu",
+        "destino": "Navegantes",
+        "qtdCntr": 0,
+        "tipoCntr": "0",
+        "pedido": "AMILTON",
+        "invoice": "26TM0628",
+        "abertura": "10/11/2026",
+        "diasAbertura": -23,
+        "status": "FINALIZADO",
+        "prontidao": "17/11/2026",
+        "etd": "17/11/2026",
+        "eta": "17/11/2026",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
+        "diasProntidao": -16,
+        "diasEtd": -16,
+        "diasEta": -16,
+        "prazo": "22/11/2026",
+        "diasPrazo": -11,
+        "situacao": "atrasado",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU164",
+        "codProjeto": "TL-00101",
+        "projeto": "Projeto Agroter",
+        "fornecedor": "Temu",
+        "destino": "RS",
+        "qtdCntr": 0,
+        "tipoCntr": "AIR",
+        "pedido": "99-00151",
+        "invoice": "25TM0571-1",
+        "abertura": "28/10/2026",
+        "diasAbertura": -36,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "12/12/2026",
+        "etd": "30/11/2026",
+        "eta": "04/12/2026",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": 9,
+        "diasEtd": -3,
+        "diasEta": 1,
+        "provisao": null,
+        "prazo": "05/12/2026",
+        "diasPrazo": 2,
+        "situacao": "pedir",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU149",
+        "codProjeto": "TL-00119",
+        "projeto": "Projeto Vilomix",
+        "fornecedor": "Honesty / Temu",
+        "destino": "",
+        "qtdCntr": 1,
+        "tipoCntr": "40HC",
+        "pedido": "99-00628",
+        "invoice": "SH-ZXH-260928 / 26TM0878",
+        "abertura": null,
+        "diasAbertura": null,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "20/11/2026",
+        "etd": "02/12/2026",
+        "eta": "19/01/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": -13,
+        "diasEtd": -1,
+        "diasEta": 47,
+        "prazo": "07/12/2026",
+        "diasPrazo": 4,
+        "situacao": "pedir",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU148-2",
+        "codProjeto": "TL-00120",
+        "projeto": "Projeto Miotto",
+        "fornecedor": "Temu",
+        "destino": "Navegantes",
+        "qtdCntr": 2,
+        "tipoCntr": "2x40hc",
+        "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
+        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872",
+        "abertura": null,
+        "diasAbertura": null,
+        "status": "VISTORIA",
+        "prontidao": "12/11/2026",
+        "etd": "03/12/2026",
+        "eta": "17/01/2026",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
+        "diasProntidao": -21,
+        "diasEtd": 0,
+        "diasEta": -320,
+        "acao": "Chegada confirmada: atualizar o status",
+        "acaoTipo": "atualizar",
+        "prazo": "08/12/2026",
+        "diasPrazo": 5,
+        "situacao": "pedir",
+        "marcado": "",
+        "arquivo": "TEMU148 - BILL_OF_MATERIALS - V1.xlsx"
+      },
+      {
+        "embarque": "TEMU156-A",
+        "codProjeto": "TL-00117",
+        "projeto": "Projeto San Bernardo lll",
+        "fornecedor": "Honesty",
+        "destino": "Asuncion",
+        "qtdCntr": 6,
+        "tipoCntr": "20GP",
+        "pedido": "99-00313 / 99-00314 / 99-00315",
+        "invoice": "SH-ZXH-261016-A",
+        "abertura": "16/10/2026",
+        "diasAbertura": -48,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "25/11/2026",
+        "etd": "05/12/2026",
+        "eta": "05/03/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": -8,
+        "diasEtd": 2,
+        "diasEta": 92,
+        "prazo": "10/12/2026",
+        "diasPrazo": 7,
+        "situacao": "vai_embarcar",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU163",
+        "codProjeto": "TL-00117",
+        "projeto": "Projeto San Bernardo lll",
+        "fornecedor": "Daltec",
+        "destino": "Asuncion",
+        "qtdCntr": 0,
+        "tipoCntr": "",
+        "pedido": "99-00355",
+        "invoice": "O-046401",
+        "abertura": "28/10/2026",
+        "diasAbertura": -36,
+        "status": "VISTORIA",
+        "prontidao": "03/11/2026",
+        "etd": "06/12/2026",
+        "eta": "09/01/2027",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
+        "diasProntidao": -30,
+        "diasEtd": 3,
+        "diasEta": 37,
+        "prazo": "11/12/2026",
+        "diasPrazo": 8,
+        "situacao": "vai_embarcar",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU150-1",
+        "codProjeto": "TL-00117",
+        "projeto": "Projeto San Bernardo lll",
+        "fornecedor": "Honesty",
+        "destino": "Asuncion",
+        "qtdCntr": 12,
+        "tipoCntr": "40hc",
+        "pedido": "99-00122",
+        "invoice": "SH-ZXH-261009-A",
+        "abertura": "16/10/2026",
+        "diasAbertura": -48,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "25/11/2026",
+        "etd": "10/12/2026",
+        "eta": "10/03/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": -8,
+        "diasEtd": 7,
+        "diasEta": 97,
+        "prazo": "15/12/2026",
+        "diasPrazo": 12,
+        "situacao": "vai_embarcar",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU158",
+        "codProjeto": "TL-00117",
+        "projeto": "Projeto San Bernardo lll",
+        "fornecedor": "Hontech-Wins",
+        "destino": "Asuncion",
+        "qtdCntr": 1,
+        "tipoCntr": "20GP",
+        "pedido": "99-00490 / 99-0082 / 99-00304 / 99-00353 / 99-00469 / 99-00470 / 99-00471",
+        "invoice": "SUMMARY / ---------------- / X26092701BR / X26092702BR / X26092703BR / X26092704BR / X26092705BR / X26092706BR / X26092707BR / X26100701BR",
+        "abertura": "21/10/2026",
+        "diasAbertura": -43,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "30/11/2026",
+        "etd": "10/12/2026",
+        "eta": "10/03/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": -3,
+        "diasEtd": 7,
+        "diasEta": 97,
+        "prazo": "15/12/2026",
+        "diasPrazo": 12,
+        "situacao": "vai_embarcar",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU153",
+        "codProjeto": "TL-00117",
+        "projeto": "Projeto San Bernardo lll",
+        "fornecedor": "Temu",
+        "destino": "Asuncion",
+        "qtdCntr": 25,
+        "tipoCntr": "40HC",
+        "pedido": "99-00132",
+        "invoice": "26TM0891",
+        "abertura": "14/10/2026",
+        "diasAbertura": -50,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "03/12/2026",
+        "etd": "13/12/2026",
+        "eta": "13/03/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": 0,
+        "diasEtd": 10,
+        "diasEta": 100,
+        "prazo": "18/12/2026",
+        "diasPrazo": 15,
+        "situacao": "vai_embarcar",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU155",
+        "codProjeto": "TL-00117",
+        "projeto": "Projeto San Bernardo lll",
+        "fornecedor": "Temu",
+        "destino": "Asuncion",
+        "qtdCntr": 6,
+        "tipoCntr": "40HC",
+        "pedido": "99-00132 / TEMU184 - reposição",
+        "invoice": "26TM0644 / 26TM0645 / 26TM0936",
+        "abertura": "16/10/2026",
+        "diasAbertura": -48,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "05/12/2026",
+        "etd": "15/12/2026",
+        "eta": "15/03/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": 2,
+        "diasEtd": 12,
+        "diasEta": 102,
+        "prazo": "20/12/2026",
+        "diasPrazo": 17,
+        "situacao": "vai_embarcar",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU174",
+        "codProjeto": "TL-00117",
+        "projeto": "Projeto San Bernardo lll",
+        "fornecedor": "Temu",
+        "destino": "",
+        "qtdCntr": 1,
+        "tipoCntr": "40HC",
+        "pedido": "Gestaçao / 99-00122 / Maternidades / 99-00132",
+        "invoice": "26TM0680 / 26TM0681 / 26TM0699 / 26TM0700 / 26TM0701 / 26TM0702 / 26TM0676 / 26TM0677",
+        "abertura": "07/11/2026",
+        "diasAbertura": -26,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "07/12/2026",
+        "etd": "17/12/2026",
+        "eta": "17/03/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": 4,
+        "diasEtd": 14,
+        "diasEta": 104,
+        "prazo": "22/12/2026",
+        "diasPrazo": 19,
+        "situacao": "vai_embarcar",
+        "marcado": "",
+        "arquivo": null
+      }
+    ],
+    "atrasadoQtd": 3,
+    "pedirQtd": 3,
+    "proximosQtd": 7
+  },
+  "reunioes": [
+    {
+      "chave": "brasil",
+      "nome": "Reunião Brasil (equipe)",
+      "data": "07/12/2026",
+      "dias": 4,
+      "pauta": [
+        {
+          "prioridade": "alta",
+          "titulo": "Atualizar status de chegadas",
+          "detalhe": "ETA venceu há mais de 5 dias e o processo continua sem finalizar.",
+          "qtd": 3,
+          "itens": [
+            "TEMU148-2",
+            "TEMU146",
+            "TEMU136 / TEMU134-2"
+          ],
+          "reuniao": "brasil"
+        },
+        {
+          "prioridade": "alta",
+          "titulo": "Financeiro: previsão de chegada vencida",
+          "detalhe": "Projeto ativo com previsão de chegada que já passou. Revisar a data e o desembolso.",
+          "qtd": 1,
+          "itens": [
+            "TEMU140"
+          ],
+          "reuniao": "brasil"
+        },
+        {
+          "prioridade": "media",
+          "titulo": "Preencher informações faltando",
+          "detalhe": "Processos com dados em branco na planilha (prontidão, ETD, ETA, status ou valor).",
+          "qtd": 17,
+          "itens": [
+            "TEMU121-2",
+            "TEMU126-2",
+            "TEMU133-2",
+            "TEMU138",
+            "TEMU139",
+            "TEMU164",
+            "TEMU180",
+            "TEMU181",
+            "TEMU134 - 4",
+            "TEMU148-3",
+            "TEMU160",
+            "TEMU163",
+            "TEMU167",
+            "TEMU168",
+            "TEMU169",
+            "TEMU172",
+            "TEMU183"
+          ],
+          "reuniao": "brasil"
+        },
+        {
+          "prioridade": "normal",
+          "titulo": "Chegadas dos próximos 15 dias",
+          "detalhe": "Provisão financeira prevista: R$ 0",
+          "qtd": 3,
+          "itens": [
+            "TEMU164",
+            "TEMU134 - 4",
+            "TEMU148-3"
+          ],
+          "reuniao": "brasil"
+        }
+      ]
+    },
+    {
+      "chave": "china",
+      "nome": "Reunião China",
+      "data": "08/12/2026",
+      "dias": 5,
+      "pauta": [
+        {
+          "prioridade": "alta",
+          "titulo": "Bill of Material atrasado",
+          "detalhe": "Já passou o prazo de 5 dias após o embarque e o BOM não foi marcado como recebido. Cobrar o exportador.",
+          "qtd": 3,
+          "itens": [
+            "TEMU137",
+            "TEMU162",
+            "TEMU147"
+          ],
+          "reuniao": "china"
+        },
+        {
+          "prioridade": "media",
+          "titulo": "Pedir Bill of Material",
+          "detalhe": "Embarcou e o prazo de 5 dias ainda está correndo: pedir o BOM ao exportador.",
+          "qtd": 3,
+          "itens": [
+            "TEMU164",
+            "TEMU149",
+            "TEMU148-2"
+          ],
+          "reuniao": "china"
+        },
+        {
+          "prioridade": "alta",
+          "titulo": "Confirmar embarque",
+          "detalhe": "ETD ainda em vermelho e a data já passou. Confirmar se embarcou e atualizar a planilha.",
+          "qtd": 2,
+          "itens": [
+            "TEMU164",
+            "TEMU149"
+          ],
+          "reuniao": "china"
+        },
+        {
+          "prioridade": "media",
+          "titulo": "Definir ETD dos processos prontos",
+          "detalhe": "Prontidão já passou e ainda não há previsão de embarque.",
+          "qtd": 5,
+          "itens": [
+            "TEMU133-2",
+            "TEMU121-2",
+            "TEMU126-2",
+            "TEMU138",
+            "TEMU139"
+          ],
+          "reuniao": "china"
+        },
+        {
+          "prioridade": "alta",
+          "titulo": "Processos sem containers e sem prontidão",
+          "detalhe": "Sem quantidade de containers e sem previsão de prontidão: levantar com o fornecedor/agente.",
+          "qtd": 1,
+          "itens": [
+            "TEMU180"
+          ],
+          "reuniao": "china"
+        },
+        {
+          "prioridade": "normal",
+          "titulo": "Prontidões dos próximos 15 dias",
+          "detalhe": "Processos que ficam prontos e precisam embarcar.",
+          "qtd": 12,
+          "itens": [
+            "TEMU153",
+            "TEMU155",
+            "TEMU174",
+            "TEMU160",
+            "TEMU150-2",
+            "TEMU157",
+            "TEMU164",
+            "TEMU175",
+            "TEMU177",
+            "TEMU166",
+            "TEMU181",
+            "TEMU182"
+          ],
+          "reuniao": "china"
+        }
       ]
     }
-  ]
+  ],
+  "diaSemana": 3
 }
