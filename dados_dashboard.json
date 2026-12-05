@@ -1,5 +1,5 @@
 {
-  "geradoEm": "04/12/2026 23:34",
+  "geradoEm": "05/12/2026 00:00",
   "kpis": {
     "totalProjetos": 18,
     "totalContainers": 16,
@@ -148,26 +148,6 @@
   ],
   "proximosETA": [
     {
-      "embarque": "TEMU164",
-      "codProjeto": "TL-00101",
-      "projeto": "Projeto Agroter",
-      "fornecedor": "Temu",
-      "destino": "RS",
-      "qtdCntr": 0,
-      "tipoCntr": "AIR",
-      "prontidao": "2026-12-12 00:00:00",
-      "etd": "30/11/2026",
-      "eta": "04/12/2026",
-      "status": "EM PRODUÇÃO",
-      "statusOp": "Prontidão e ETD OK",
-      "etd7dias": false,
-      "chegando10": true,
-      "observacoes": "",
-      "invoice": "25TM0571-1",
-      "pedido": "99-00151",
-      "abertura": "28/10/2026"
-    },
-    {
       "embarque": "TEMU134 - 4",
       "codProjeto": "TL-00100",
       "projeto": "Projeto San Bernardo ll",
@@ -201,7 +181,7 @@
       "status": "SOBRE AGUAS",
       "statusOp": "Prontidão e ETD OK",
       "etd7dias": false,
-      "chegando10": false,
+      "chegando10": true,
       "observacoes": "ABRIR PROCESSO COM DESPACHANTE",
       "invoice": "26TM0870\n26TM0871",
       "pedido": "99-00224\n99-0022526\nTM0901 (sem pedido feito)",
@@ -266,6 +246,26 @@
       "invoice": "SH-ZXH-260928\n26TM0878",
       "pedido": "99-00628",
       "abertura": null
+    },
+    {
+      "embarque": "TEMU156-B",
+      "codProjeto": "TL-00117",
+      "projeto": "Projeto San Bernardo lll",
+      "fornecedor": "Honesty",
+      "destino": "Asuncion",
+      "qtdCntr": 6,
+      "tipoCntr": "20GP",
+      "prontidao": "2026-11-10 00:00:00",
+      "etd": "07/12/2023",
+      "eta": "05/02/2027",
+      "status": "VISTORIA",
+      "statusOp": "Prontidão e ETD OK",
+      "etd7dias": false,
+      "chegando10": false,
+      "observacoes": "",
+      "invoice": "SH-ZXH-261016-B",
+      "pedido": "99-00313\n99-00314\n99-00315",
+      "abertura": "01/10/2026"
     }
   ],
   "embarques": [
@@ -1063,7 +1063,7 @@
       "status": "SOBRE AGUAS",
       "statusOp": "Prontidão e ETD OK",
       "etd7dias": false,
-      "chegando10": false,
+      "chegando10": true,
       "observacoes": "ABRIR PROCESSO COM DESPACHANTE",
       "invoice": "26TM0870\n26TM0871",
       "pedido": "99-00224\n99-0022526\nTM0901 (sem pedido feito)",
@@ -1123,7 +1123,7 @@
       "status": "EM PRODUÇÃO",
       "statusOp": "Prontidão e ETD OK",
       "etd7dias": false,
-      "chegando10": true,
+      "chegando10": false,
       "observacoes": "",
       "invoice": "25TM0571-1",
       "pedido": "99-00151",
