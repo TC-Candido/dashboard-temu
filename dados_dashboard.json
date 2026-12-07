@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 19:00",
+  "geradoEm": "07/12/2026 19:34",
   "kpis": {
     "totalProjetos": 18,
     "totalContainers": 16,
@@ -1389,6 +1389,26 @@
       "abertura": null
     },
     {
+      "embarque": "TEMU157",
+      "codProjeto": "TL-00117",
+      "projeto": "Projeto San Bernardo lll",
+      "fornecedor": "Temu",
+      "destino": "Asuncion",
+      "qtdCntr": 1,
+      "tipoCntr": "40HC",
+      "prontidao": "2026-12-10 00:00:00",
+      "etd": "20/12/2026",
+      "eta": "20/03/2027",
+      "status": "EM PRODUÇÃO",
+      "statusOp": "Prontidão e ETD OK",
+      "etd7dias": false,
+      "chegando10": false,
+      "observacoes": "",
+      "invoice": "26TM0896",
+      "pedido": "99-00122",
+      "abertura": "19/10/2026"
+    },
+    {
       "embarque": "TEMU182",
       "codProjeto": "TL-99999",
       "projeto": "Amostra",
@@ -1467,26 +1487,6 @@
       "invoice": "SH-ZXH-261021",
       "pedido": "99-00353\n99-00355 \n99-00304",
       "abertura": "31/10/2026"
-    },
-    {
-      "embarque": "TEMU157",
-      "codProjeto": "TL-00117",
-      "projeto": "Projeto San Bernardo lll",
-      "fornecedor": "Temu",
-      "destino": "Asuncion",
-      "qtdCntr": 1,
-      "tipoCntr": "40HC",
-      "prontidao": "2026-12-10 00:00:00",
-      "etd": "20/12/2026",
-      "eta": "20/03/2027",
-      "status": "EM PRODUÇÃO",
-      "statusOp": "Prontidão e ETD OK",
-      "etd7dias": false,
-      "chegando10": false,
-      "observacoes": "",
-      "invoice": "26TM0896",
-      "pedido": "99-00122",
-      "abertura": "19/10/2026"
     },
     {
       "embarque": "TEMU175",
