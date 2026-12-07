@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 11:00",
+  "geradoEm": "07/12/2026 11:34",
   "kpis": {
     "totalSaldo": 2925719.73,
     "qtdAberto": 85,
@@ -2092,9 +2092,9 @@
       "pago3": 20343.96,
       "saldo": 0.0,
       "statusCambio": "Pago Total",
-      "previsao": "23/11/2026",
-      "previsaoDias": -14,
-      "previsaoLabel": "14d atrás",
+      "previsao": "26/11/2026",
+      "previsaoDias": -11,
+      "previsaoLabel": "11d atrás",
       "statusVenc": "Quitado",
       "pagoEUA": 0
     },
@@ -2113,9 +2113,9 @@
       "pago3": 1386.0,
       "saldo": 0.0,
       "statusCambio": "Pago Total",
-      "previsao": "23/11/2026",
-      "previsaoDias": -14,
-      "previsaoLabel": "14d atrás",
+      "previsao": "26/11/2026",
+      "previsaoDias": -11,
+      "previsaoLabel": "11d atrás",
       "statusVenc": "Quitado",
       "pagoEUA": 0
     },

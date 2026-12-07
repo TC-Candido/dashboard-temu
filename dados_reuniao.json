@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 11:00",
+  "geradoEm": "07/12/2026 11:34",
   "hoje": "07/12/2026",
   "limChegada": "22/12/2026",
   "limProntidao": "22/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.6962,
+    "atual": 5.6358,
     "data": "07/12/2026",
-    "variacao": -0.0042,
-    "variacaoPct": -0.07,
+    "variacao": -0.0646,
+    "variacaoPct": -1.13,
     "min": 5.3849,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "07/12",
         "iso": "2026-12-07",
-        "v": 5.6962
+        "v": 5.6358
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "10:50",
+    "hora": "11:28",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -684,12 +684,12 @@
       "status": "SOBRE AGUAS",
       "prontidao": "21/08/2026",
       "etd": "15/09/2026",
-      "eta": "30/11/2026",
+      "eta": "03/12/2026",
       "etdConf": "confirmado",
       "etaConf": "confirmado",
       "diasProntidao": -108,
       "diasEtd": -83,
-      "diasEta": -7,
+      "diasEta": -4,
       "acao": "Chegada confirmada: atualizar o status",
       "acaoTipo": "atualizar"
     },
@@ -708,12 +708,12 @@
       "status": "SOBRE AGUAS",
       "prontidao": "12/08/2026",
       "etd": "14/09/2026",
-      "eta": "30/11/2026",
+      "eta": "03/12/2026",
       "etdConf": "confirmado",
       "etaConf": "confirmado",
       "diasProntidao": -117,
       "diasEtd": -84,
-      "diasEta": -7,
+      "diasEta": -4,
       "acao": "Chegada confirmada: atualizar o status",
       "acaoTipo": "atualizar"
     }
@@ -811,54 +811,6 @@
         "diasProntidao": -87,
         "diasEtd": -53,
         "diasEta": -9,
-        "acao": "Chegada confirmada: atualizar o status",
-        "acaoTipo": "atualizar"
-      },
-      {
-        "embarque": "TEMU134 -3",
-        "codProjeto": "TL-00100",
-        "projeto": "Projeto San Bernardo ll",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 3,
-        "tipoCntr": "40hc",
-        "pedido": "99-00132",
-        "invoice": "26TM0773-3",
-        "abertura": "12/07/2026",
-        "diasAbertura": -148,
-        "status": "SOBRE AGUAS",
-        "prontidao": "21/08/2026",
-        "etd": "15/09/2026",
-        "eta": "30/11/2026",
-        "etdConf": "confirmado",
-        "etaConf": "confirmado",
-        "diasProntidao": -108,
-        "diasEtd": -83,
-        "diasEta": -7,
-        "acao": "Chegada confirmada: atualizar o status",
-        "acaoTipo": "atualizar"
-      },
-      {
-        "embarque": "TEMU133-1",
-        "codProjeto": "TL-00100",
-        "projeto": "Projeto San Bernardo ll",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 3,
-        "tipoCntr": "2*40HC / 1*20GP",
-        "pedido": "99-00132",
-        "invoice": "26TM0643",
-        "abertura": "03/07/2026",
-        "diasAbertura": -157,
-        "status": "SOBRE AGUAS",
-        "prontidao": "12/08/2026",
-        "etd": "14/09/2026",
-        "eta": "30/11/2026",
-        "etdConf": "confirmado",
-        "etaConf": "confirmado",
-        "diasProntidao": -117,
-        "diasEtd": -84,
-        "diasEta": -7,
         "acao": "Chegada confirmada: atualizar o status",
         "acaoTipo": "atualizar"
       },
@@ -1368,11 +1320,9 @@
       "prioridade": "alta",
       "titulo": "Atualizar status de chegadas",
       "detalhe": "ETA venceu há mais de 5 dias e o processo continua sem finalizar.",
-      "qtd": 3,
+      "qtd": 1,
       "itens": [
-        "TEMU140",
-        "TEMU134 -3",
-        "TEMU133-1"
+        "TEMU140"
       ],
       "reuniao": "brasil"
     },
@@ -1959,11 +1909,9 @@
           "prioridade": "alta",
           "titulo": "Atualizar status de chegadas",
           "detalhe": "ETA venceu há mais de 5 dias e o processo continua sem finalizar.",
-          "qtd": 3,
+          "qtd": 1,
           "itens": [
-            "TEMU140",
-            "TEMU134 -3",
-            "TEMU133-1"
+            "TEMU140"
           ],
           "reuniao": "brasil"
         },
