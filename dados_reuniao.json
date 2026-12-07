@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 09:00",
+  "geradoEm": "07/12/2026 09:34",
   "hoje": "07/12/2026",
   "limChegada": "22/12/2026",
   "limProntidao": "22/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.7004,
+    "atual": 5.7051,
     "data": "07/12/2026",
-    "variacao": 0.0,
-    "variacaoPct": 0.0,
+    "variacao": 0.0047,
+    "variacaoPct": 0.08,
     "min": 5.3849,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "07/12",
         "iso": "2026-12-07",
-        "v": 5.7004
+        "v": 5.7051
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "04:39",
+    "hora": "09:30",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -311,8 +311,8 @@
       "projeto": "Projeto San Bernardo lll",
       "fornecedor": "Temu",
       "destino": "Asuncion",
-      "qtdCntr": 2,
-      "tipoCntr": "1x20GP / 1x40HC",
+      "qtdCntr": 1,
+      "tipoCntr": "40HC",
       "pedido": "99-00122",
       "invoice": "26TM0896",
       "abertura": "19/10/2026",
@@ -1618,7 +1618,7 @@
         "qtdCntr": 2,
         "tipoCntr": "2x40hc",
         "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
-        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs / FRD2026092301",
+        "invoice": "•\t26TM0867 / •\t26TM0868 / •\t26TM0869 / •\t26TM0872 / •\t25TM0571-2 - 1pc drive wheel / •\tHontech - 2 boxes LED BULBs",
         "abertura": null,
         "diasAbertura": null,
         "status": "VISTORIA",
@@ -1858,8 +1858,8 @@
         "projeto": "Projeto San Bernardo lll",
         "fornecedor": "Temu",
         "destino": "Asuncion",
-        "qtdCntr": 2,
-        "tipoCntr": "1x20GP / 1x40HC",
+        "qtdCntr": 1,
+        "tipoCntr": "40HC",
         "pedido": "99-00122",
         "invoice": "26TM0896",
         "abertura": "19/10/2026",

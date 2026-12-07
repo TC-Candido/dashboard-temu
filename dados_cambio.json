@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 09:00",
+  "geradoEm": "07/12/2026 09:34",
   "kpis": {
     "totalSaldo": 2925719.73,
     "qtdAberto": 85,
@@ -1578,7 +1578,7 @@
       "codProjeto": "TL-00117",
       "embarque": "TEMU138",
       "fornecedor": "='Follow Up'!E40",
-      "fatura": "26TM0870\n26TM0871",
+      "fatura": "•\t26TM0870 \n•\t26TM0871\n•\t26TM0901 - 376pcs fasteners\n•\t26TM0628 - 23pcs controllers\n•\tHontech samples\n•\tCIXI drinkers\n•\tAutosow sample - 4sets\n•\tFaread ear tags (FRD2026092301 - 8 boxes)",
       "valor": 9734.4,
       "pct1": 30.0,
       "pago1": 2920.32,

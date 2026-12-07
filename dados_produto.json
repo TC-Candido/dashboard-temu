@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 09:00",
+  "geradoEm": "07/12/2026 09:34",
   "total": 78,
   "ativos": 43,
   "itens": [
@@ -690,7 +690,7 @@
       "embarque": "TEMU148-3",
       "pedido": "99-00224 / 99-0022526 / TM0901 (sem pedido feito)",
       "fornecedor": "Temu",
-      "invoice": "26TM0870 / 26TM0871",
+      "invoice": "•\t26TM0870 / •\t26TM0871 / •\t26TM0901 - 376pcs fasteners / •\t26TM0628 - 23pcs controllers / •\tHontech samples / •\tCIXI drinkers / •\tAutosow sample - 4sets / •\tFaread ear tags (FRD2026092301 - 8 boxes)",
       "qtdCntr": 1,
       "tipoCntr": "40HC",
       "etd": "06/11/2026",
@@ -701,7 +701,7 @@
       "ativo": true
     },
     {
-      "produto": "AutoSow - Refer to The Drawing Design One Stall Layout - 50 sets / Stainless Drinker - 1.669 peças / Steel Floor Support - 11.150 peças / AutoSow - 4 conjuntos / Gestation Cage - 1 conjunto (16 gaiolas) / PVC Drop Tube - 16 peças / Handling Gate 1300 × 750 - 7 peças / Handling Gate 800 × 700 - 3 peças / Handling Gate 900 × 700 - 2 peças / Handling Gate 910 × 700 - 1 peça / Auto Sow Station - 4 units / Double Side Window Frame 1000pc / Single Side Window Frame 200 pc / AutoSow - Refer to The Drawing Design One Stall Layout / Galvanized Clamp / Stainless Feeder - 271 PC / FDX Eartags Readers FRD6100 with Oncon logo - 66 pc / FDX Eartags FRD101-1 with Oncon logo - 3000pc / HDX Eartags Readers FRD6100H with Oncon logo - 3 pc / Male Tages - 3000 pc / Handheld FDX readers FRD5410 with Oncon logo - 3 pc",
+      "produto": "AutoSow - Refer to The Drawing Design One Stall Layout - 50 sets / Stainless Drinker - 1.669 peças / Steel Floor Support - 11.150 peças / AutoSow - 4 conjuntos / Gestation Cage - 1 conjunto (16 gaiolas) / PVC Drop Tube - 16 peças / Handling Gate 1300 × 750 - 7 peças / Handling Gate 800 × 700 - 3 peças / Handling Gate 900 × 700 - 2 peças / Handling Gate 910 × 700 - 1 peça / Auto Sow Station - 4 units / Double Side Window Frame 1000pc / Single Side Window Frame 200 pc / AutoSow - Refer to The Drawing Design One Stall Layout / Galvanized Clamp / Stainless Feeder - 271 PC / Male Tages - 3000 pc / Handheld FDX readers FRD5410 with Oncon logo - 3 pc",
       "projeto": "Projeto Miotto + agroter + Estoque + Garantia",
       "codProjeto": "TL-00120",
       "embarque": "TEMU137",
@@ -741,7 +741,7 @@
       "embarque": "TEMU148-2",
       "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
       "fornecedor": "Temu",
-      "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs / FRD2026092301",
+      "invoice": "•\t26TM0867 / •\t26TM0868 / •\t26TM0869 / •\t26TM0872 / •\t25TM0571-2 - 1pc drive wheel / •\tHontech - 2 boxes LED BULBs",
       "qtdCntr": 2,
       "tipoCntr": "2x40hc",
       "etd": "03/12/2026",
@@ -929,8 +929,8 @@
       "pedido": "99-00122",
       "fornecedor": "Temu",
       "invoice": "26TM0896",
-      "qtdCntr": 2,
-      "tipoCntr": "1x20GP / 1x40HC",
+      "qtdCntr": 1,
+      "tipoCntr": "40HC",
       "etd": "20/12/2026",
       "eta": "20/03/2027",
       "entrega": "30/03/2027",

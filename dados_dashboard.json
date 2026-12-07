@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 09:00",
+  "geradoEm": "07/12/2026 09:34",
   "kpis": {
     "totalProjetos": 18,
     "totalContainers": 16,
@@ -182,7 +182,7 @@
       "etd7dias": false,
       "chegando10": false,
       "observacoes": "ABRIR PROCESSO COM DESPACHANTE",
-      "invoice": "26TM0870\n26TM0871",
+      "invoice": "•\t26TM0870 \n•\t26TM0871\n•\t26TM0901 - 376pcs fasteners\n•\t26TM0628 - 23pcs controllers\n•\tHontech samples\n•\tCIXI drinkers\n•\tAutosow sample - 4sets\n•\tFaread ear tags (FRD2026092301 - 8 boxes)",
       "pedido": "99-00224\n99-0022526\nTM0901 (sem pedido feito)",
       "abertura": "10/11/2026"
     },
@@ -242,7 +242,7 @@
       "etd7dias": false,
       "chegando10": false,
       "observacoes": "",
-      "invoice": "26TM0867\n26TM0868\n26TM0869\n26TM0872\n25TM0571-2\namostra - hontech\n26TM0901\nHontech - 2 caixas de LEDs\nFRD2026092301",
+      "invoice": "•\t26TM0867\n•\t26TM0868\n•\t26TM0869\n•\t26TM0872\n•\t25TM0571-2 - 1pc drive wheel\n•\tHontech - 2 boxes LED BULBs",
       "pedido": "99-00219\n99-00220 \n99-00223\n99-00585",
       "abertura": null
     },
@@ -1084,7 +1084,7 @@
       "etd7dias": false,
       "chegando10": false,
       "observacoes": "ABRIR PROCESSO COM DESPACHANTE",
-      "invoice": "26TM0870\n26TM0871",
+      "invoice": "•\t26TM0870 \n•\t26TM0871\n•\t26TM0901 - 376pcs fasteners\n•\t26TM0628 - 23pcs controllers\n•\tHontech samples\n•\tCIXI drinkers\n•\tAutosow sample - 4sets\n•\tFaread ear tags (FRD2026092301 - 8 boxes)",
       "pedido": "99-00224\n99-0022526\nTM0901 (sem pedido feito)",
       "abertura": "10/11/2026"
     },
@@ -1144,7 +1144,7 @@
       "etd7dias": false,
       "chegando10": false,
       "observacoes": "",
-      "invoice": "26TM0867\n26TM0868\n26TM0869\n26TM0872\n25TM0571-2\namostra - hontech\n26TM0901\nHontech - 2 caixas de LEDs\nFRD2026092301",
+      "invoice": "•\t26TM0867\n•\t26TM0868\n•\t26TM0869\n•\t26TM0872\n•\t25TM0571-2 - 1pc drive wheel\n•\tHontech - 2 boxes LED BULBs",
       "pedido": "99-00219\n99-00220 \n99-00223\n99-00585",
       "abertura": null
     },
@@ -1354,8 +1354,8 @@
       "projeto": "Projeto San Bernardo lll",
       "fornecedor": "Temu",
       "destino": "Asuncion",
-      "qtdCntr": 2,
-      "tipoCntr": "1x20GP\n1x40HC",
+      "qtdCntr": 1,
+      "tipoCntr": "40HC",
       "prontidao": "2026-12-10 00:00:00",
       "etd": "20/12/2026",
       "eta": "20/03/2027",
