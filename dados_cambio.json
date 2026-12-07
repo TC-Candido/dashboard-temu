@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 08:34",
+  "geradoEm": "07/12/2026 09:00",
   "kpis": {
     "totalSaldo": 2925719.73,
     "qtdAberto": 85,
@@ -1578,7 +1578,7 @@
       "codProjeto": "TL-00117",
       "embarque": "TEMU138",
       "fornecedor": "='Follow Up'!E40",
-      "fatura": "TEMU148\nSH-ZXH-260917\nTEMU137\nSH-ZXH-260714\n\n4 Units Auto Sow\nTEMU142\nSH-ZXH-260814\nTEMU144\nSH-ZXH-260811\nTEMU151\nGRAMPO\nTEMU151\nCOMEDOURO\nTEMU148",
+      "fatura": "26TM0870\n26TM0871",
       "valor": 9734.4,
       "pct1": 30.0,
       "pago1": 2920.32,
@@ -2478,7 +2478,7 @@
     },
     {
       "projeto": "Projeto San Bernardo lll",
-      "codProjeto": "TL-00100",
+      "codProjeto": "TL-00117",
       "embarque": "TEMU159",
       "fornecedor": "TEMU",
       "fatura": "26TM0860",
@@ -2604,7 +2604,7 @@
     },
     {
       "projeto": "Projeto San Bernardo lll",
-      "codProjeto": "TL-00100",
+      "codProjeto": "TL-00117",
       "embarque": "TEMU156-B",
       "fornecedor": "Honesty",
       "fatura": "SH-ZXH-261016-B",
@@ -2625,7 +2625,7 @@
     },
     {
       "projeto": "Projeto San Bernardo lll",
-      "codProjeto": "TL-00100",
+      "codProjeto": "TL-00117",
       "embarque": "TEMU157",
       "fornecedor": "TEMU",
       "fatura": "26TM0896",
@@ -2646,7 +2646,7 @@
     },
     {
       "projeto": "Projeto San Bernardo lll",
-      "codProjeto": "TL-00100",
+      "codProjeto": "TL-00117",
       "embarque": "TEMU158",
       "fornecedor": "Hontech",
       "fatura": "SUMMARY",
@@ -2668,7 +2668,7 @@
     {
       "projeto": "Projeto San Bernardo lll",
       "codProjeto": "TL-00117",
-      "embarque": "TEMU163",
+      "embarque": "TEMU149",
       "fornecedor": "Honesty",
       "fatura": "SH-ZXH-261021",
       "valor": 5425.0,

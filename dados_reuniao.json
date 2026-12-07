@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 08:34",
+  "geradoEm": "07/12/2026 09:00",
   "hoje": "07/12/2026",
   "limChegada": "22/12/2026",
   "limProntidao": "22/12/2026",
@@ -176,12 +176,12 @@
   "coresLidas": true,
   "avisosCores": [],
   "kpis": {
-    "chegandoQtd": 2,
+    "chegandoQtd": 1,
     "provisao15": 0,
     "prontidaoQtd": 11,
     "confirmarQtd": 4,
     "prontosSemEtd": 5,
-    "faltandoQtd": 17,
+    "faltandoQtd": 16,
     "semDadosQtd": 1,
     "abertosQtd": 0,
     "chegaramQtd": 4,
@@ -234,29 +234,6 @@
       "diasProntidao": -93,
       "diasEtd": -81,
       "diasEta": 0,
-      "provisao": null
-    },
-    {
-      "embarque": "TEMU148-3",
-      "codProjeto": "TL-00120",
-      "projeto": "Projeto Miotto",
-      "fornecedor": "Temu",
-      "destino": "",
-      "qtdCntr": 1,
-      "tipoCntr": "40HC",
-      "pedido": "99-00224 / 99-0022526 / TM0901 (sem pedido feito)",
-      "invoice": "26TM0870 / 26TM0871",
-      "abertura": "10/11/2026",
-      "diasAbertura": -27,
-      "status": "SOBRE AGUAS",
-      "prontidao": "01/11/2026",
-      "etd": "06/11/2026",
-      "eta": "15/12/2026",
-      "etdConf": "confirmado",
-      "etaConf": "confirmado",
-      "diasProntidao": -36,
-      "diasEtd": -31,
-      "diasEta": 8,
       "provisao": null
     }
   ],
@@ -814,30 +791,6 @@
     ],
     "etaVencido": [
       {
-        "embarque": "TEMU148-2",
-        "codProjeto": "TL-00120",
-        "projeto": "Projeto Miotto",
-        "fornecedor": "Temu",
-        "destino": "Navegantes",
-        "qtdCntr": 2,
-        "tipoCntr": "2x40hc",
-        "pedido": "99-00219 / 99-00220 / 99-00223 / 99-00585",
-        "invoice": "26TM0867 / 26TM0868 / 26TM0869 / 26TM0872 / 25TM0571-2 / amostra - hontech / 26TM0901 / Hontech - 2 caixas de LEDs / FRD2026092301",
-        "abertura": null,
-        "diasAbertura": null,
-        "status": "VISTORIA",
-        "prontidao": "12/11/2026",
-        "etd": "03/12/2026",
-        "eta": "17/01/2026",
-        "etdConf": "confirmado",
-        "etaConf": "confirmado",
-        "diasProntidao": -25,
-        "diasEtd": -4,
-        "diasEta": -324,
-        "acao": "Chegada confirmada: atualizar o status",
-        "acaoTipo": "atualizar"
-      },
-      {
         "embarque": "TEMU140",
         "codProjeto": "TL-00111",
         "projeto": "Estoque Temu 1",
@@ -1159,32 +1112,6 @@
         ]
       },
       {
-        "embarque": "TEMU148-3",
-        "codProjeto": "TL-00120",
-        "projeto": "Projeto Miotto",
-        "fornecedor": "Temu",
-        "destino": "",
-        "qtdCntr": 1,
-        "tipoCntr": "40HC",
-        "pedido": "99-00224 / 99-0022526 / TM0901 (sem pedido feito)",
-        "invoice": "26TM0870 / 26TM0871",
-        "abertura": "10/11/2026",
-        "diasAbertura": -27,
-        "status": "SOBRE AGUAS",
-        "prontidao": "01/11/2026",
-        "etd": "06/11/2026",
-        "eta": "15/12/2026",
-        "etdConf": "confirmado",
-        "etaConf": "confirmado",
-        "diasProntidao": -36,
-        "diasEtd": -31,
-        "diasEta": 8,
-        "provisao": null,
-        "faltas": [
-          "Valor no financeiro"
-        ]
-      },
-      {
         "embarque": "TEMU160",
         "codProjeto": "TL-00117",
         "projeto": "Projeto San Bernardo lll",
@@ -1441,9 +1368,8 @@
       "prioridade": "alta",
       "titulo": "Atualizar status de chegadas",
       "detalhe": "ETA venceu há mais de 5 dias e o processo continua sem finalizar.",
-      "qtd": 4,
+      "qtd": 3,
       "itens": [
-        "TEMU148-2",
         "TEMU140",
         "TEMU134 -3",
         "TEMU133-1"
@@ -1488,7 +1414,7 @@
       "prioridade": "media",
       "titulo": "Preencher informações faltando",
       "detalhe": "Processos com dados em branco na planilha (prontidão, ETD, ETA, status ou valor).",
-      "qtd": 17,
+      "qtd": 16,
       "itens": [
         "TEMU121-2",
         "TEMU126-2",
@@ -1498,7 +1424,6 @@
         "TEMU180",
         "TEMU181",
         "TEMU134 - 4",
-        "TEMU148-3",
         "TEMU160",
         "TEMU163",
         "TEMU164",
@@ -1514,10 +1439,9 @@
       "prioridade": "normal",
       "titulo": "Chegadas dos próximos 15 dias",
       "detalhe": "Provisão financeira prevista: R$ 0",
-      "qtd": 2,
+      "qtd": 1,
       "itens": [
-        "TEMU134 - 4",
-        "TEMU148-3"
+        "TEMU134 - 4"
       ],
       "reuniao": "brasil"
     },
@@ -1700,14 +1624,12 @@
         "status": "VISTORIA",
         "prontidao": "12/11/2026",
         "etd": "03/12/2026",
-        "eta": "17/01/2026",
+        "eta": "17/01/2027",
         "etdConf": "confirmado",
         "etaConf": "confirmado",
         "diasProntidao": -25,
         "diasEtd": -4,
-        "diasEta": -324,
-        "acao": "Chegada confirmada: atualizar o status",
-        "acaoTipo": "atualizar",
+        "diasEta": 41,
         "prazo": "08/12/2026",
         "diasPrazo": 1,
         "situacao": "pedir",
@@ -2037,9 +1959,8 @@
           "prioridade": "alta",
           "titulo": "Atualizar status de chegadas",
           "detalhe": "ETA venceu há mais de 5 dias e o processo continua sem finalizar.",
-          "qtd": 4,
+          "qtd": 3,
           "itens": [
-            "TEMU148-2",
             "TEMU140",
             "TEMU134 -3",
             "TEMU133-1"
@@ -2060,7 +1981,7 @@
           "prioridade": "media",
           "titulo": "Preencher informações faltando",
           "detalhe": "Processos com dados em branco na planilha (prontidão, ETD, ETA, status ou valor).",
-          "qtd": 17,
+          "qtd": 16,
           "itens": [
             "TEMU121-2",
             "TEMU126-2",
@@ -2070,7 +1991,6 @@
             "TEMU180",
             "TEMU181",
             "TEMU134 - 4",
-            "TEMU148-3",
             "TEMU160",
             "TEMU163",
             "TEMU164",
@@ -2086,10 +2006,9 @@
           "prioridade": "normal",
           "titulo": "Chegadas dos próximos 15 dias",
           "detalhe": "Provisão financeira prevista: R$ 0",
-          "qtd": 2,
+          "qtd": 1,
           "itens": [
-            "TEMU134 - 4",
-            "TEMU148-3"
+            "TEMU134 - 4"
           ],
           "reuniao": "brasil"
         }
