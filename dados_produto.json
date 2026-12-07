@@ -1,7 +1,7 @@
 {
-  "geradoEm": "05/12/2026 19:00",
+  "geradoEm": "07/12/2026 07:34",
   "total": 78,
-  "ativos": 45,
+  "ativos": 43,
   "itens": [
     {
       "produto": "",
@@ -561,8 +561,8 @@
       "eta": "18/11/2026",
       "entrega": "03/11/2026",
       "etaIso": "2026-11-18",
-      "status": "DESEMBRAÇO",
-      "ativo": true
+      "status": "FINALIZADO",
+      "ativo": false
     },
     {
       "produto": "Cortina Dog House 1,5x15- galpão 1 / Cortina Dog House 1,5x15- galpão 2 / Cortina Dog House 1,5x42- galpão 1 / Cortina Dog House 1,5x42- galpão 2 / Cortinas lateral - galpão 1 / Cortinas lateral - galpão 2 / --------------- / Farrowing Crate - 45 sets",
@@ -578,8 +578,8 @@
       "eta": "20/11/2026",
       "entrega": "02/12/2026",
       "etaIso": "2026-11-20",
-      "status": "DESEMBRAÇO",
-      "ativo": true
+      "status": "FINALIZADO",
+      "ativo": false
     },
     {
       "produto": "26TM0672 / Cooling Pad System - Boa Fé / Exhaust Fans - BOA Fé / 26TM0748 / Exhaust Fan Shutter Fastener / TEMU141 l 26TM0820 / Double-sided ventilation window 1000 pc / Single-sided roof ventilation window 200 pc / TEMU145 l 26TM0833 / PVC PIPE 60*4*1500MM = 10 pç / 01070056 FUNNEL 60MM = 10 pc / 01210003-V2 AUTODOS BASICO 10L=10 / 0207ZC0183 - L TYPE MOUNTING BAR L=6M / 40*40*3MM HDG - 100pc / 07010742 ONCON CON080 Antena+leitor FDX = 10 / TEMU140 l 26TM0836 / 01.018.02100 Exhaust fans 220V/60Hz - 90pc / 01.018.02101 Exhaust fans 380V/60Hz - 90pc",
@@ -999,10 +999,10 @@
       "invoice": "26TM0644 / 26TM0645 / 26TM0936",
       "qtdCntr": 6,
       "tipoCntr": "40HC",
-      "etd": "15/12/2026",
-      "eta": "15/03/2027",
-      "entrega": "25/03/2027",
-      "etaIso": "2027-03-15",
+      "etd": "30/12/2026",
+      "eta": "30/03/2027",
+      "entrega": "09/04/2027",
+      "etaIso": "2027-03-30",
       "status": "EM PRODUÇÃO",
       "ativo": true
     },
