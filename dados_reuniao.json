@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 13:34",
+  "geradoEm": "07/12/2026 14:00",
   "hoje": "07/12/2026",
   "limChegada": "22/12/2026",
   "limProntidao": "22/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.6573,
+    "atual": 5.6632,
     "data": "07/12/2026",
-    "variacao": -0.0431,
-    "variacaoPct": -0.76,
+    "variacao": -0.0372,
+    "variacaoPct": -0.65,
     "min": 5.3849,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "07/12",
         "iso": "2026-12-07",
-        "v": 5.6573
+        "v": 5.6632
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "13:30",
+    "hora": "13:53",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -181,11 +181,11 @@
     "prontidaoQtd": 11,
     "confirmarQtd": 4,
     "prontosSemEtd": 5,
-    "faltandoQtd": 16,
-    "semDadosQtd": 1,
+    "faltandoQtd": 11,
+    "semDadosQtd": 0,
     "abertosQtd": 0,
     "chegaramQtd": 4,
-    "prontidaoMes": 18,
+    "prontidaoMes": 19,
     "chegandoMes": 2,
     "emAndamento": 43,
     "finalizados": 35
@@ -409,13 +409,13 @@
       "diasAbertura": -35,
       "status": "EM PRODUÇÃO",
       "prontidao": "13/12/2026",
-      "etd": null,
-      "eta": null,
-      "etdConf": null,
-      "etaConf": null,
+      "etd": "23/12/2026",
+      "eta": "23/03/2027",
+      "etdConf": "previsao",
+      "etaConf": "previsao",
       "diasProntidao": 6,
-      "diasEtd": null,
-      "diasEta": null
+      "diasEtd": 16,
+      "diasEta": 106
     },
     {
       "embarque": "TEMU181",
@@ -431,13 +431,13 @@
       "diasAbertura": null,
       "status": "",
       "prontidao": "15/12/2026",
-      "etd": null,
-      "eta": null,
-      "etdConf": null,
-      "etaConf": null,
+      "etd": "25/12/2026",
+      "eta": "25/03/2027",
+      "etdConf": "previsao",
+      "etaConf": "previsao",
       "diasProntidao": 8,
-      "diasEtd": null,
-      "diasEta": null
+      "diasEtd": 18,
+      "diasEta": 108
     },
     {
       "embarque": "TEMU182",
@@ -596,30 +596,7 @@
       "diasEta": null
     }
   ],
-  "semDados": [
-    {
-      "embarque": "TEMU180",
-      "codProjeto": "TL-00118",
-      "projeto": "Projeto Vilomix",
-      "fornecedor": "Temu",
-      "destino": "Asuncion",
-      "qtdCntr": 0,
-      "tipoCntr": "",
-      "pedido": "99-00691",
-      "invoice": "26TM0925",
-      "abertura": "20/11/2026",
-      "diasAbertura": -17,
-      "status": "EM PRODUÇÃO",
-      "prontidao": null,
-      "etd": null,
-      "eta": null,
-      "etdConf": null,
-      "etaConf": null,
-      "diasProntidao": null,
-      "diasEtd": null,
-      "diasEta": null
-    }
-  ],
+  "semDados": [],
   "abertos": [],
   "chegaram": [
     {
@@ -986,32 +963,6 @@
         ]
       },
       {
-        "embarque": "TEMU180",
-        "codProjeto": "TL-00118",
-        "projeto": "Projeto Vilomix",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 0,
-        "tipoCntr": "",
-        "pedido": "99-00691",
-        "invoice": "26TM0925",
-        "abertura": "20/11/2026",
-        "diasAbertura": -17,
-        "status": "EM PRODUÇÃO",
-        "prontidao": null,
-        "etd": null,
-        "eta": null,
-        "etdConf": null,
-        "etaConf": null,
-        "diasProntidao": null,
-        "diasEtd": null,
-        "diasEta": null,
-        "faltas": [
-          "Prontidão",
-          "Qtd de containers"
-        ]
-      },
-      {
         "embarque": "TEMU181",
         "codProjeto": "TL-00118",
         "projeto": "Projeto Vilomix",
@@ -1025,13 +976,13 @@
         "diasAbertura": null,
         "status": "",
         "prontidao": "15/12/2026",
-        "etd": null,
-        "eta": null,
-        "etdConf": null,
-        "etaConf": null,
+        "etd": "25/12/2026",
+        "eta": "25/03/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
         "diasProntidao": 8,
-        "diasEtd": null,
-        "diasEta": null,
+        "diasEtd": 18,
+        "diasEta": 108,
         "faltas": [
           "Qtd de containers",
           "Status"
@@ -1141,81 +1092,6 @@
         ]
       },
       {
-        "embarque": "TEMU167",
-        "codProjeto": "TL-00117",
-        "projeto": "Projeto San Bernardo lll",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 0,
-        "tipoCntr": "",
-        "pedido": "99-00355",
-        "invoice": "26TM0861",
-        "abertura": "02/11/2026",
-        "diasAbertura": -35,
-        "status": "EM PRODUÇÃO",
-        "prontidao": "23/12/2026",
-        "etd": "02/01/2027",
-        "eta": "02/04/2027",
-        "etdConf": "previsao",
-        "etaConf": "previsao",
-        "diasProntidao": 16,
-        "diasEtd": 26,
-        "diasEta": 116,
-        "faltas": [
-          "Qtd de containers"
-        ]
-      },
-      {
-        "embarque": "TEMU168",
-        "codProjeto": "TL-00117",
-        "projeto": "Projeto San Bernardo lll",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 0,
-        "tipoCntr": "",
-        "pedido": "99-00353",
-        "invoice": "26TM0862",
-        "abertura": "02/11/2026",
-        "diasAbertura": -35,
-        "status": "EM PRODUÇÃO",
-        "prontidao": "31/12/2026",
-        "etd": "10/01/2027",
-        "eta": "10/04/2027",
-        "etdConf": "previsao",
-        "etaConf": "previsao",
-        "diasProntidao": 24,
-        "diasEtd": 34,
-        "diasEta": 124,
-        "faltas": [
-          "Qtd de containers"
-        ]
-      },
-      {
-        "embarque": "TEMU169",
-        "codProjeto": "TL-00117",
-        "projeto": "Projeto San Bernardo lll",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 0,
-        "tipoCntr": "",
-        "pedido": "99-00482",
-        "invoice": "26TM0859",
-        "abertura": "02/11/2026",
-        "diasAbertura": -35,
-        "status": "EM PRODUÇÃO",
-        "prontidao": "31/12/2026",
-        "etd": "10/01/2027",
-        "eta": "10/04/2027",
-        "etdConf": "previsao",
-        "etaConf": "previsao",
-        "diasProntidao": 24,
-        "diasEtd": 34,
-        "diasEta": 124,
-        "faltas": [
-          "Qtd de containers"
-        ]
-      },
-      {
         "embarque": "TEMU172",
         "codProjeto": "TL-00117",
         "projeto": "Projeto San Bernardo lll",
@@ -1236,31 +1112,6 @@
         "diasProntidao": 28,
         "diasEtd": 38,
         "diasEta": 128,
-        "faltas": [
-          "Qtd de containers"
-        ]
-      },
-      {
-        "embarque": "TEMU183",
-        "codProjeto": "TL-00117",
-        "projeto": "Projeto San Bernardo lll",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 0,
-        "tipoCntr": "",
-        "pedido": "99-00691",
-        "invoice": "26TM0893",
-        "abertura": "20/11/2026",
-        "diasAbertura": -17,
-        "status": "EM PRODUÇÃO",
-        "prontidao": "15/01/2027",
-        "etd": null,
-        "eta": null,
-        "etdConf": null,
-        "etaConf": null,
-        "diasProntidao": 39,
-        "diasEtd": null,
-        "diasEta": null,
         "faltas": [
           "Qtd de containers"
         ]
@@ -1351,37 +1202,22 @@
       "reuniao": "china"
     },
     {
-      "prioridade": "alta",
-      "titulo": "Processos sem containers e sem prontidão",
-      "detalhe": "Sem quantidade de containers e sem previsão de prontidão: levantar com o fornecedor/agente.",
-      "qtd": 1,
-      "itens": [
-        "TEMU180"
-      ],
-      "reuniao": "china"
-    },
-    {
       "prioridade": "media",
       "titulo": "Preencher informações faltando",
       "detalhe": "Processos com dados em branco na planilha (prontidão, ETD, ETA, status ou valor).",
-      "qtd": 16,
+      "qtd": 11,
       "itens": [
         "TEMU121-2",
         "TEMU126-2",
         "TEMU133-2",
         "TEMU138",
         "TEMU139",
-        "TEMU180",
         "TEMU181",
         "TEMU134 - 4",
         "TEMU160",
         "TEMU163",
         "TEMU164",
-        "TEMU167",
-        "TEMU168",
-        "TEMU169",
-        "TEMU172",
-        "TEMU183"
+        "TEMU172"
       ],
       "reuniao": "brasil"
     },
@@ -1929,24 +1765,19 @@
           "prioridade": "media",
           "titulo": "Preencher informações faltando",
           "detalhe": "Processos com dados em branco na planilha (prontidão, ETD, ETA, status ou valor).",
-          "qtd": 16,
+          "qtd": 11,
           "itens": [
             "TEMU121-2",
             "TEMU126-2",
             "TEMU133-2",
             "TEMU138",
             "TEMU139",
-            "TEMU180",
             "TEMU181",
             "TEMU134 - 4",
             "TEMU160",
             "TEMU163",
             "TEMU164",
-            "TEMU167",
-            "TEMU168",
-            "TEMU169",
-            "TEMU172",
-            "TEMU183"
+            "TEMU172"
           ],
           "reuniao": "brasil"
         },
@@ -2017,16 +1848,6 @@
             "TEMU126-2",
             "TEMU138",
             "TEMU139"
-          ],
-          "reuniao": "china"
-        },
-        {
-          "prioridade": "alta",
-          "titulo": "Processos sem containers e sem prontidão",
-          "detalhe": "Sem quantidade de containers e sem previsão de prontidão: levantar com o fornecedor/agente.",
-          "qtd": 1,
-          "itens": [
-            "TEMU180"
           ],
           "reuniao": "china"
         },
