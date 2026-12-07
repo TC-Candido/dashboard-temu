@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 07:34",
+  "geradoEm": "07/12/2026 08:00",
   "hoje": "07/12/2026",
   "limChegada": "22/12/2026",
   "limProntidao": "22/12/2026",
@@ -178,17 +178,17 @@
   "kpis": {
     "chegandoQtd": 2,
     "provisao15": 0,
-    "prontidaoQtd": 10,
+    "prontidaoQtd": 11,
     "confirmarQtd": 4,
     "prontosSemEtd": 5,
     "faltandoQtd": 17,
     "semDadosQtd": 1,
     "abertosQtd": 0,
     "chegaramQtd": 4,
-    "prontidaoMes": 17,
+    "prontidaoMes": 18,
     "chegandoMes": 2,
-    "emAndamento": 45,
-    "finalizados": 33
+    "emAndamento": 43,
+    "finalizados": 35
   },
   "etapas": [
     {
@@ -206,10 +206,6 @@
     {
       "nome": "Atracado",
       "qtd": 1
-    },
-    {
-      "nome": "Desembaraço",
-      "qtd": 2
     },
     {
       "nome": "Sem status",
@@ -487,6 +483,28 @@
       "diasProntidao": 11,
       "diasEtd": 21,
       "diasEta": 69
+    },
+    {
+      "embarque": "TEMU155",
+      "codProjeto": "TL-00117",
+      "projeto": "Projeto San Bernardo lll",
+      "fornecedor": "Temu",
+      "destino": "Asuncion",
+      "qtdCntr": 6,
+      "tipoCntr": "40HC",
+      "pedido": "99-00132 / TEMU184 - reposição",
+      "invoice": "26TM0644 / 26TM0645 / 26TM0936",
+      "abertura": "16/10/2026",
+      "diasAbertura": -52,
+      "status": "EM PRODUÇÃO",
+      "prontidao": "20/12/2026",
+      "etd": "30/12/2026",
+      "eta": "30/03/2027",
+      "etdConf": "previsao",
+      "etaConf": "previsao",
+      "diasProntidao": 13,
+      "diasEtd": 23,
+      "diasEta": 113
     }
   ],
   "prontosSemEtd": [
@@ -816,54 +834,6 @@
         "diasProntidao": -25,
         "diasEtd": -4,
         "diasEta": -324,
-        "acao": "Chegada confirmada: atualizar o status",
-        "acaoTipo": "atualizar"
-      },
-      {
-        "embarque": "TEMU146",
-        "codProjeto": "TL-00099",
-        "projeto": "Projeto San Bernardo l",
-        "fornecedor": "Temu",
-        "destino": "PARANÁGUA",
-        "qtdCntr": 2,
-        "tipoCntr": "20DRY / 40HC",
-        "pedido": "",
-        "invoice": "26TM0842",
-        "abertura": "31/07/2026",
-        "diasAbertura": -129,
-        "status": "DESEMBRAÇO",
-        "prontidao": "09/09/2026",
-        "etd": "27/09/2026",
-        "eta": "18/11/2026",
-        "etdConf": "confirmado",
-        "etaConf": "confirmado",
-        "diasProntidao": -89,
-        "diasEtd": -71,
-        "diasEta": -19,
-        "acao": "Chegada confirmada: atualizar o status",
-        "acaoTipo": "atualizar"
-      },
-      {
-        "embarque": "TEMU136",
-        "codProjeto": "TL-00100",
-        "projeto": "Projeto San Bernardo ll",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 1,
-        "tipoCntr": "40hc",
-        "pedido": "99-00122 / 99-00132 / TEMU134-2",
-        "invoice": "26TM0796 / 26TM0797 / 26TM0804 / 26TM0805 / 26TM0788 / 26TM0789 / 26TM0773-2",
-        "abertura": "19/06/2026",
-        "diasAbertura": -171,
-        "status": "DESEMBRAÇO",
-        "prontidao": "29/07/2026",
-        "etd": "03/09/2026",
-        "eta": "20/11/2026",
-        "etdConf": "confirmado",
-        "etaConf": "confirmado",
-        "diasProntidao": -131,
-        "diasEtd": -95,
-        "diasEta": -17,
         "acao": "Chegada confirmada: atualizar o status",
         "acaoTipo": "atualizar"
       },
@@ -1471,11 +1441,9 @@
       "prioridade": "alta",
       "titulo": "Atualizar status de chegadas",
       "detalhe": "ETA venceu há mais de 5 dias e o processo continua sem finalizar.",
-      "qtd": 6,
+      "qtd": 4,
       "itens": [
         "TEMU148-2",
-        "TEMU146",
-        "TEMU136",
         "TEMU140",
         "TEMU134 -3",
         "TEMU133-1"
@@ -1557,7 +1525,7 @@
       "prioridade": "normal",
       "titulo": "Prontidões dos próximos 15 dias",
       "detalhe": "Processos que ficam prontos e precisam embarcar.",
-      "qtd": 10,
+      "qtd": 11,
       "itens": [
         "TEMU174",
         "TEMU150-2",
@@ -1568,7 +1536,8 @@
         "TEMU177",
         "TEMU166",
         "TEMU181",
-        "TEMU182"
+        "TEMU182",
+        "TEMU155"
       ],
       "reuniao": "china"
     }
@@ -1881,33 +1850,6 @@
         "arquivo": null
       },
       {
-        "embarque": "TEMU155",
-        "codProjeto": "TL-00117",
-        "projeto": "Projeto San Bernardo lll",
-        "fornecedor": "Temu",
-        "destino": "Asuncion",
-        "qtdCntr": 6,
-        "tipoCntr": "40HC",
-        "pedido": "99-00132 / TEMU184 - reposição",
-        "invoice": "26TM0644 / 26TM0645 / 26TM0936",
-        "abertura": "16/10/2026",
-        "diasAbertura": -52,
-        "status": "EM PRODUÇÃO",
-        "prontidao": "05/12/2026",
-        "etd": "15/12/2026",
-        "eta": "15/03/2027",
-        "etdConf": "previsao",
-        "etaConf": "previsao",
-        "diasProntidao": -2,
-        "diasEtd": 8,
-        "diasEta": 98,
-        "prazo": "20/12/2026",
-        "diasPrazo": 13,
-        "situacao": "vai_embarcar",
-        "marcado": "",
-        "arquivo": null
-      },
-      {
         "embarque": "TEMU174",
         "codProjeto": "TL-00117",
         "projeto": "Projeto San Bernardo lll",
@@ -2072,7 +2014,7 @@
     ],
     "atrasadoQtd": 4,
     "pedirQtd": 4,
-    "proximosQtd": 10
+    "proximosQtd": 9
   },
   "reunioes": [
     {
@@ -2095,11 +2037,9 @@
           "prioridade": "alta",
           "titulo": "Atualizar status de chegadas",
           "detalhe": "ETA venceu há mais de 5 dias e o processo continua sem finalizar.",
-          "qtd": 6,
+          "qtd": 4,
           "itens": [
             "TEMU148-2",
-            "TEMU146",
-            "TEMU136",
             "TEMU140",
             "TEMU134 -3",
             "TEMU133-1"
@@ -2227,7 +2167,7 @@
           "prioridade": "normal",
           "titulo": "Prontidões dos próximos 15 dias",
           "detalhe": "Processos que ficam prontos e precisam embarcar.",
-          "qtd": 10,
+          "qtd": 11,
           "itens": [
             "TEMU174",
             "TEMU150-2",
@@ -2238,7 +2178,8 @@
             "TEMU177",
             "TEMU166",
             "TEMU181",
-            "TEMU182"
+            "TEMU182",
+            "TEMU155"
           ],
           "reuniao": "china"
         }
