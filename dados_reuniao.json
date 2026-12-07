@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 16:00",
+  "geradoEm": "07/12/2026 16:34",
   "hoje": "07/12/2026",
   "limChegada": "22/12/2026",
   "limProntidao": "22/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.658,
+    "atual": 5.6929,
     "data": "07/12/2026",
-    "variacao": -0.0424,
-    "variacaoPct": -0.74,
+    "variacao": -0.0075,
+    "variacaoPct": -0.13,
     "min": 5.3849,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "07/12",
         "iso": "2026-12-07",
-        "v": 5.658
+        "v": 5.6929
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "15:52",
+    "hora": "16:28",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -187,7 +187,7 @@
     "chegaramQtd": 4,
     "prontidaoMes": 19,
     "chegandoMes": 2,
-    "emAndamento": 43,
+    "emAndamento": 44,
     "finalizados": 35
   },
   "etapas": [
@@ -197,7 +197,7 @@
     },
     {
       "nome": "Vistoria",
-      "qtd": 8
+      "qtd": 9
     },
     {
       "nome": "Sobre águas",
@@ -1509,13 +1509,13 @@
         "projeto": "Projeto San Bernardo lll",
         "fornecedor": "Temu",
         "destino": "Asuncion",
-        "qtdCntr": 25,
+        "qtdCntr": 6,
         "tipoCntr": "40HC",
         "pedido": "99-00132",
         "invoice": "26TM0891",
         "abertura": "14/10/2026",
         "diasAbertura": -54,
-        "status": "EM PRODUÇÃO",
+        "status": "VISTORIA",
         "prontidao": "03/12/2026",
         "etd": "13/12/2026",
         "eta": "13/03/2027",

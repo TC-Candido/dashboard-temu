@@ -1,7 +1,7 @@
 {
-  "geradoEm": "07/12/2026 16:00",
-  "total": 78,
-  "ativos": 43,
+  "geradoEm": "07/12/2026 16:34",
+  "total": 79,
+  "ativos": 44,
   "itens": [
     {
       "produto": "",
@@ -861,7 +861,24 @@
       "pedido": "99-00132",
       "fornecedor": "Temu",
       "invoice": "26TM0891",
-      "qtdCntr": 25,
+      "qtdCntr": 6,
+      "tipoCntr": "40HC",
+      "etd": "13/12/2026",
+      "eta": "13/03/2027",
+      "entrega": "23/03/2027",
+      "etaIso": "2027-03-13",
+      "status": "VISTORIA",
+      "ativo": true
+    },
+    {
+      "produto": "Farrowing Crate",
+      "projeto": "Projeto San Bernardo lll",
+      "codProjeto": "TL-00117",
+      "embarque": "TEMU153",
+      "pedido": "99-00132",
+      "fornecedor": "Temu",
+      "invoice": "26TM0891",
+      "qtdCntr": 19,
       "tipoCntr": "40HC",
       "etd": "13/12/2026",
       "eta": "13/03/2027",
