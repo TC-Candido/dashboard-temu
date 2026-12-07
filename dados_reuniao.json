@@ -1,5 +1,5 @@
 {
-  "geradoEm": "07/12/2026 14:00",
+  "geradoEm": "07/12/2026 14:34",
   "hoje": "07/12/2026",
   "limChegada": "22/12/2026",
   "limProntidao": "22/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.6632,
+    "atual": 5.6548,
     "data": "07/12/2026",
-    "variacao": -0.0372,
-    "variacaoPct": -0.65,
+    "variacao": -0.0456,
+    "variacaoPct": -0.8,
     "min": 5.3849,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "07/12",
         "iso": "2026-12-07",
-        "v": 5.6632
+        "v": 5.6548
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "13:53",
+    "hora": "14:28",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -1477,33 +1477,6 @@
         "arquivo": null
       },
       {
-        "embarque": "TEMU150-1",
-        "codProjeto": "TL-00117",
-        "projeto": "Projeto San Bernardo lll",
-        "fornecedor": "Honesty",
-        "destino": "Asuncion",
-        "qtdCntr": 12,
-        "tipoCntr": "40hc",
-        "pedido": "99-00122",
-        "invoice": "SH-ZXH-261009-A",
-        "abertura": "16/10/2026",
-        "diasAbertura": -52,
-        "status": "EM PRODUÇÃO",
-        "prontidao": "25/11/2026",
-        "etd": "10/12/2026",
-        "eta": "10/03/2027",
-        "etdConf": "previsao",
-        "etaConf": "previsao",
-        "diasProntidao": -12,
-        "diasEtd": 3,
-        "diasEta": 93,
-        "prazo": "15/12/2026",
-        "diasPrazo": 8,
-        "situacao": "vai_embarcar",
-        "marcado": "",
-        "arquivo": null
-      },
-      {
         "embarque": "TEMU158",
         "codProjeto": "TL-00117",
         "projeto": "Projeto San Bernardo lll",
@@ -1580,6 +1553,33 @@
         "diasEta": 100,
         "prazo": "22/12/2026",
         "diasPrazo": 15,
+        "situacao": "vai_embarcar",
+        "marcado": "",
+        "arquivo": null
+      },
+      {
+        "embarque": "TEMU150-1",
+        "codProjeto": "TL-00117",
+        "projeto": "Projeto San Bernardo lll",
+        "fornecedor": "Honesty",
+        "destino": "Asuncion",
+        "qtdCntr": 12,
+        "tipoCntr": "40hc",
+        "pedido": "99-00122",
+        "invoice": "SH-ZXH-261009-A",
+        "abertura": "16/10/2026",
+        "diasAbertura": -52,
+        "status": "EM PRODUÇÃO",
+        "prontidao": "25/11/2026",
+        "etd": "20/12/2026",
+        "eta": "20/03/2027",
+        "etdConf": "previsao",
+        "etaConf": "previsao",
+        "diasProntidao": -12,
+        "diasEtd": 13,
+        "diasEta": 103,
+        "prazo": "25/12/2026",
+        "diasPrazo": 18,
         "situacao": "vai_embarcar",
         "marcado": "",
         "arquivo": null
