@@ -1,5 +1,5 @@
 {
-  "geradoEm": "08/12/2026 12:34",
+  "geradoEm": "08/12/2026 13:00",
   "hoje": "08/12/2026",
   "limChegada": "23/12/2026",
   "limProntidao": "23/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.7771,
+    "atual": 5.7725,
     "data": "08/12/2026",
-    "variacao": 0.0899,
-    "variacaoPct": 1.58,
+    "variacao": 0.0853,
+    "variacaoPct": 1.5,
     "min": 5.4366,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "08/12",
         "iso": "2026-12-08",
-        "v": 5.7771
+        "v": 5.7725
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "12:29",
+    "hora": "12:53",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -1371,7 +1371,7 @@
         "diasPrazo": -1,
         "situacao": "atrasado",
         "marcado": "",
-        "arquivo": null
+        "arquivo": "SH-ZXH-260928 BOM.xlsx"
       },
       {
         "embarque": "TEMU148-2",
