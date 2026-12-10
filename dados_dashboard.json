@@ -1,9 +1,9 @@
 {
-  "geradoEm": "09/12/2026 23:34",
+  "geradoEm": "10/12/2026 00:00",
   "kpis": {
     "totalProjetos": 18,
     "totalContainers": 16,
-    "etd7dias": 3,
+    "etd7dias": 4,
     "chegando10dias": 0
   },
   "statusCounts": {
@@ -97,7 +97,7 @@
       "eta": "17/03/2027",
       "status": "EM PRODUÇÃO",
       "statusOp": "Prontidão e ETD OK",
-      "etd7dias": false,
+      "etd7dias": true,
       "chegando10": false,
       "observacoes": "",
       "invoice": "26TM0680\n26TM0681\n26TM0699\n26TM0700\n26TM0701\n26TM0702\n26TM0676\n26TM0677",
@@ -1461,7 +1461,7 @@
       "eta": "17/03/2027",
       "status": "EM PRODUÇÃO",
       "statusOp": "Prontidão e ETD OK",
-      "etd7dias": false,
+      "etd7dias": true,
       "chegando10": false,
       "observacoes": "",
       "invoice": "26TM0680\n26TM0681\n26TM0699\n26TM0700\n26TM0701\n26TM0702\n26TM0676\n26TM0677",
