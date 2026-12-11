@@ -1,14 +1,14 @@
 {
-  "geradoEm": "11/12/2026 08:34",
+  "geradoEm": "11/12/2026 09:00",
   "kpis": {
-    "totalSaldo": 2935350.06,
+    "totalSaldo": 2934550.06,
     "qtdAberto": 88,
     "venc30": 0,
     "vencidos": 0
   },
   "fornSaldo": {
     "Temu": 1414658.0,
-    "Honesty": 936483.22,
+    "Honesty": 935683.22,
     "TEMU": 566359.11,
     "Hontech": 12076.5,
     "Daltec": 5773.23
@@ -2629,14 +2629,14 @@
       "embarque": "TEMU156-A",
       "fornecedor": "Honesty",
       "fatura": "SH-ZXH-261016-A",
-      "valor": 4800.0,
+      "valor": 4000.0,
       "pct1": 0,
       "pago1": 0,
       "pct2": 0,
       "pago2": 0,
       "pct3": 0,
       "pago3": 0,
-      "saldo": 4800.0,
+      "saldo": 4000.0,
       "statusCambio": "Aguardando 2ª Parcela",
       "previsao": null,
       "previsaoDias": null,
