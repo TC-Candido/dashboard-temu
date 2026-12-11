@@ -1,5 +1,5 @@
 {
-  "geradoEm": "11/12/2026 09:34",
+  "geradoEm": "11/12/2026 10:00",
   "hoje": "11/12/2026",
   "limChegada": "26/12/2026",
   "limProntidao": "26/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.7426,
+    "atual": 5.7364,
     "data": "11/12/2026",
-    "variacao": -0.0353,
-    "variacaoPct": -0.61,
+    "variacao": -0.0415,
+    "variacaoPct": -0.72,
     "min": 5.4597,
     "max": 5.9488,
     "serie": [
@@ -165,12 +165,12 @@
       {
         "d": "11/12",
         "iso": "2026-12-11",
-        "v": 5.7426
+        "v": 5.7364
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "09:25",
+    "hora": "09:56",
     "desatualizado": false
   },
   "coresLidas": true,
@@ -1581,8 +1581,8 @@
         "prontidao": "25/11/2026",
         "etd": "20/12/2026",
         "eta": "20/03/2027",
-        "etdConf": "previsao",
-        "etaConf": "previsao",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
         "diasProntidao": -16,
         "diasEtd": 9,
         "diasEta": 99,
@@ -1608,8 +1608,8 @@
         "prontidao": "10/12/2026",
         "etd": "20/12/2026",
         "eta": "20/03/2027",
-        "etdConf": "previsao",
-        "etaConf": "previsao",
+        "etdConf": "confirmado",
+        "etaConf": "confirmado",
         "diasProntidao": -1,
         "diasEtd": 9,
         "diasEta": 99,
