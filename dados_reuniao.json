@@ -1,5 +1,5 @@
 {
-  "geradoEm": "16/12/2026 09:00",
+  "geradoEm": "16/12/2026 09:34",
   "hoje": "16/12/2026",
   "limChegada": "31/12/2026",
   "limProntidao": "31/12/2026",
@@ -10,10 +10,10 @@
   "diasAbertura": 15,
   "diasChegou": 7,
   "dolar": {
-    "atual": 5.7876,
+    "atual": 5.7836,
     "data": "16/12/2026",
-    "variacao": 0.0048,
-    "variacaoPct": 0.08,
+    "variacao": 0.0008,
+    "variacaoPct": 0.01,
     "min": 5.5086,
     "max": 5.9488,
     "serie": [
@@ -165,17 +165,17 @@
       {
         "d": "16/12",
         "iso": "2026-12-16",
-        "v": 5.7876
+        "v": 5.7836
       }
     ],
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
-    "hora": "08:53",
+    "hora": "09:29",
     "desatualizado": false
   },
   "coresLidas": false,
   "avisosCores": [
-    "Não consegui abrir a planilha para ler as cores: [WinError 2] O sistema não pode encontrar o arquivo especificado"
+    "Não consegui abrir a planilha para ler as cores: [WinError 3] O sistema não pode encontrar o caminho especificado"
   ],
   "kpis": {
     "chegandoQtd": 1,
@@ -1284,7 +1284,7 @@
         "diasPrazo": -9,
         "situacao": "atrasado",
         "marcado": "",
-        "arquivo": "1.2 Honesty - SH-ZXH-260928 BOM.xlsx"
+        "arquivo": null
       },
       {
         "embarque": "TEMU148-2",
@@ -1311,7 +1311,7 @@
         "diasPrazo": -8,
         "situacao": "atrasado",
         "marcado": "",
-        "arquivo": "2. Proforma BOM - Miotto 2nd shipment.xlsx"
+        "arquivo": null
       },
       {
         "embarque": "TEMU156-A",
@@ -1338,7 +1338,7 @@
         "diasPrazo": -6,
         "situacao": "atrasado",
         "marcado": "",
-        "arquivo": "SH-ZXH-261016-A BOM.xlsx"
+        "arquivo": null
       },
       {
         "embarque": "TEMU163",
@@ -1446,7 +1446,7 @@
         "diasPrazo": 6,
         "situacao": "vai_embarcar",
         "marcado": "",
-        "arquivo": "Proforma BOM TEMU174.xlsx"
+        "arquivo": null
       },
       {
         "embarque": "TEMU150-2",
@@ -1500,7 +1500,7 @@
         "diasPrazo": 9,
         "situacao": "vai_embarcar",
         "marcado": "",
-        "arquivo": "SH-ZXH-261009-A BOM.xlsx"
+        "arquivo": null
       },
       {
         "embarque": "TEMU157",
@@ -1527,7 +1527,7 @@
         "diasPrazo": 9,
         "situacao": "vai_embarcar",
         "marcado": "",
-        "arquivo": "Proforma BOM - Invoice no. 26TM0896.xlsx"
+        "arquivo": null
       },
       {
         "embarque": "TEMU160",
