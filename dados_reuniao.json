@@ -1,5 +1,5 @@
 {
-  "geradoEm": "22/12/2026 13:00",
+  "geradoEm": "22/12/2026 13:34",
   "hoje": "22/12/2026",
   "limChegada": "06/01/2027",
   "limProntidao": "06/01/2027",
@@ -171,7 +171,7 @@
     "fonte": "Dólar comercial (compra) — AwesomeAPI",
     "titulo": "Dólar comercial — flutuante",
     "hora": "12:52",
-    "desatualizado": false
+    "desatualizado": true
   },
   "coresLidas": false,
   "avisosCores": [
